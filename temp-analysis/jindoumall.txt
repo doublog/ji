@@ -1,0 +1,3397 @@
+HTTP/1.1 200 OK
+Date: Thu, 17 Dec 2026 05:49:00 GMT
+Content-Type: text/html; charset=utf-8
+Connection: keep-alive
+Pragma: no-cache
+Cache-Control: no-store
+Expires: Thu, 17 Dec 2026 05:49:00 GMT
+Set-Cookie: yiUIIlbdQT3fO=qaGv-6KJj5n313Pqt4smUr0SFytgeZuhgKlWgYlMoWJljFJ0ZV3iz8FMkGDr8xvzCj-FjfA5IDSd7eRvOGGrdtfVgYRTmDedsR3P5R_fdB2Ig; Path=/; expires=Sun, 14 Dec 2036 05:49:00 GMT; Secure; HttpOnly
+Server: elb
+Content-Length: 146418
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta content="text/html; charset=utf-8" http-equiv="Content-Type" />
+	<meta content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=0" name="viewport">
+	<meta content="yes" name="apple-mobile-web-app-capable" />
+	<meta content="yes" name="apple-touch-fullscreen" />
+	<meta content="telephone=no,email=no" name="format-detection" />
+	<meta content="fullscreen=yes,useHistoryState=yes,transition=yes" name="App-Config" />
+	<meta content="no" name="msapplication-tap-hightlight">
+	<title>金豆让你躺着省钱</title>
+	<!-- <link href="https://www.189.cn/wapactivity/JinDouMall/theNewVersion/css/style_change0212.css" rel="stylesheet"> -->
+	<!-- <link href="https://www.189.cn/wapactivity/JinDouMall/260713/css/style.css" rel="stylesheet"> -->
+	<link href="https://www.189.cn/wapactivity/JinDouMall/theNewVersion/css/style_2607.css" rel="stylesheet">
+	<link href="https://www.189.cn/wapactivity/JinDouMall/css/style_month.css" rel="stylesheet">
+	<link href="https://www.189.cn/wapactivity/JinDouMall/css/swiper.min.css" rel="stylesheet">
+	<meta id="57g4Ce6whgda" content="--n2tdLD7S5Oa4_ck92StlyISx2YJU48DziPbKUfIzIyF_loCej0qncQZv3TqK-OqUPzi5tWuOQydwNupRouGBAzN8CUNFf3x_iG-9NnWRH3He5xmqlvuFfENAMrAP-wEbzB1RY0zen_0j3mfvKOuqmGqd7EkfivRcePk1hNbDqOcTCBN6oJCY9BsUpWk9itCKVruWcWMj50XXR7bjt_zoLTTBXIjU7OgGMBRi2hXK7KexjE3HSJxd3XLZ_qQV8fhbjOwBfCZZwteM53xqoM6bS4U_iN8xX15-_s3HX80XLGn9yEHMwUu-Q3Oq_tKI6hSAi2WCSP4ye-I2DxFEUCu9nt2W94DUOzXD_RpQSkyCUcdh5IxiBvniBNZHkZDXaqYCI8zOuCC0nro6C-UBauJ7GGsmlYuXjoNNDarmbU047IYU824B581QCEWAddKexIg0dw72NfG_0Txga1-W3hf58R8IJzql3F7utT-Xwi-_mpVYxcJzn1ecai5-E9JWvWNKeEO72whT8B5rhQjIUInZc7xbheNSXpzvtDTlQfcmBHVQm5nkvoyevrVS7ob4KVUeJEGOMTkTfOv9FrTkvbXhh9abrqDXp-dRg9HLgRkA1SN018vrl1_TI8kjFoyKBR2TM2MCyy8Yk7dEVlugrvIpF97e6ce_j01oCnLoGu6MvU840S_89Kd09g4Xmob6C8" r='m'><!--[if lt IE 9]><script r='m'>document.createElement("section")</script><![endif]--><script type="text/javascript" r='m'>$_ts=window['$_ts'];if(!$_ts)$_ts={};$_ts.nsd=17874;$_ts.cd="qhJSrcqlJ1ZqHGA5r1lsHGWyccZqHGl5rPlTHGAyccZqHGE5qnlsHGlyhPZqHGQ5rclshaq5qOWmEA02mqA8haqurpVBqkgqHGlolnZqHGQ5rclshaq5qOWmrn72mAAwhaq5ruglEpWBqrGcHGWflugDEpGkHGVfDqE3qPVKrkVBqkgrHG3flnZqDqA5r1lsHGWyccZqHGl5rGQshaq5rkgmEpWBqkgkHGqflnZqHG3ur1l-osKwJsAoWuE0tk9APs3HOenOsl2DTXyKhW6VAdFIk8SVH8Uq83Av245zYPjmKPrDxszaUKzYWAUvrNZchgTgUUZ972NCQTquYb46V6RiUoZN35wtJvmiA13ZSmGat1Q9tkIcUPavJYpAKwmjKVwdWmln6vQCpu0-HU4gpcEdU200t-0fhkQZKT9jBsx3QTeXQOizW1TbsvaZM7RvQ2xFJDV9NYfMJ199xPjXW2T3t1ATM_zmFCJxUDGuTlfW1K0TWTivVYrcxuSIUFZBEPQNJupMaPZPJTqCMD6DwbQTsswbJdpq89reA0TH4Pl_U2gCtc1ehuW0Km7LxtSEAsrkWUASe0Z6p2w13OUZYspiVbQbHWp3Wc9vxcGCa2g7xuRSYDU1YbeVAlS6pHfN8VRtMvTa0CEPHTywJcjeE1anKm7LxtNV8DfXRVRWTUrjYvJGQKnBs0ZT1oQbHWp3Wc9vxcG6jTywt1Qa19IbFvAe1TJeAjS_s0NrI9eXjKSfxuewUuFuE1ENJOpRK4WfAOrVw2TX_kJpVlTNRC8NiOpkWor-AM0yKTgTtP397uEgKmGjx9HZKKV63YSPF_7XJlRQA20d00p9M9E9H26lWnavxnLeKZEBE9yLFCyAT6qgRTTS3DuWJmrQsUY6JHgfi2y8JPG9B1ZSW2fMtcsVQ2YVpT2LIzpYiKRBUoV54DpYQ9fvxOulKkqNxnALJtN8U19v1TyZ06Rup6mcF94t8bRsFswrFjy7Q1QdUYZC7nlPtsQ5KYXuEYrLMCz7sWNaYTp1JlYrd9guIswQWK8eiYz8J1LbxhWSW2f3tPRVuKeP32Y8s9heMlxjp2wDFiwMwCTlxkywSkW7xnQjJsHcUPavY9fWQJwVWTqZ10V-jsNBs6eUVKO23PEdU200t-0fhkm3KnG9nOwk3bw9UsFB1YYZWUSmUdRSY2x1pn3ZSmGat1Q9tk1LU20NxTJX3WSiFVfNpmw8ZuwOp9Wd364qWblvHTTIJ-WfEP90Wm2M7nmRYTRsVvi-399S1KYSWWNKYUlCsmJrBs2MUOVjxP1uWOJ3KcLbKQ3_hsRf1VfH4mxTQs06R2sjQlmFpcA5UQAuhcQvtOVda2g7xCA53Csw1uruVoYNYzYhAbmWKVESaoEPHTywJcjeE1auKm7LxHL4p9ZuKVSoj92A1lwSVvkws62JIUQbHWp3Wc9vxcG0-2ywt1wOYCknVb00UKJDVXzPVOx1VmSG72xfxuewUuFuE1ENHYzRt-T2MmlepDEd6lpCJ2ZSRvdTsbNaICpmxtY3KuVNxc3j-OmwKc993usS3YmLpT2H1WSDw6YeHOxj6slupcQZUTCBhnEvtsAaKZEBEbNIMura6DSKJTSfF9OTM6r7wUm51wgfi2y8JPG9B1ZnKmGjxvsVW0SPQ2prIHrapvSis9Yzn9L0w9A9H26lWnavxnL6KZEBEvmopmTJTDNWQkTXVTvXRC3TVmxGpHgfi2y8JPG9B1ZnJYfMtcsNMKJ-pbg6AdW6QDQCQlw0umRrQ6YrxOulKkqNxnALJFe8U19vIbraj6rcwmRlQDsF3lYiU0lCJizipnQdUYZC7nlPtsQaKYXuEU2nRoSH35T7FC30wKeY_C3gFmSxWb8eiYz8J1LbxhWSWTf38nfwSclaxn99tPukUng0HsZjRIlfhcQZWsWdB1eMJ199xPjjU2T3tYTIJ-JzwK2NtbNuZCZ7F6rjFc-SwbSNKcNIJ-JzwK2NtbNuZCZ7F6rjFc-SwbSNKcNIJ-JzwK2NtbNuZCZ7F6rjFc-SwbSNKcNIJ-JzwK2NtbNuZCZ7F6rjFc-SwbSNKcNIJ-JzwK2NtbNuZCZ7F6rjFc-SwbSNKcNIJ-JzwK2NtbNuZCZ7F6rjFc-SwbSNKcNIJ-JzwK2NtbNuZCZ7F6rjFc-SwbSNKcNIJ-JzwK2NtbNuZCZ7F6rjFc-SwbSNKcNIJ-JzwK2NtbNuZCZ7F6rjFc-SwbSNKcNIJ-JzwK2NtbNuZCZ7F6rjFc-SwbSNKcNIJ-JzwK2NtbNuZCZ7F6rjFc-SwbSNKcNIJ-JzwK2NtbNuZCZ7F6rjFc-SwbSNKcNIJ-JzwK2NtbNuZCZ7F6rjFc-SwbSNKcNIJ-JzwK2NtbNuZCZ7F6rjFc-SwbSNKcNIJ-JzwK2NtbNuZCZ7F6rjFc-SwbSNKcNIJ-JzwK2NtbNuZCZ7F6rjFc-SwbSNKcNIJ-JzwK2NtbNuZCZ7F6rjFc-SwbSNKcNIJ-JzwK2NtbNuZCZ7F6rjFc-SwbSNKcNIJ-JzwK2NtbNuZCZ7F6rjFc-SwbSNKcNIJ-JzwK2NtbNuZCZ7F6rjFc-SwbSNKcNIJ-JzwK2NtbNuZCZ7F6rjFc-SwbSNKcNIJ-JzwK2NtbNuZCZ7F6rjFc-SwbSNKcNIJ-J3KnQjw6T24cSfwvROQoKaRCmSRcGZHdLuRkQ0HPN74cl7QUwu3YXuKcEjwoevwMrPQ6RGQvQN4Cxv3o3-1UdJFbwzQ1zV35TLQTRGFbm2_CNBFnz93bkeiO9CRPfXwM0Bwowa3T9jSclBwoS2wnv5QoJGQUV-wBy9RU3L16TVebpLQ1fK3Us0QmJGFKJvQBR7MPz9JkE55OQTJcz7wn1uw6xa3mzRtBmCMD9NFomjZneXQD2jK1-lWnS-QDNLtBmCMD9NFomjZneXQD2jK1-lWnS-QDNLtBmCMD9NFomjZneXQD2jK1-lWnS-QDNLtBmCMD9NFomjZneXQD2jK1-lWnS-QDNLtBmCMD9NFomjZneXQD2jK1-lWnS-QDNLtBmCMD9NFomjZneXQD2jK1-lWnS-QDNLtBmCMD9NFomjZneXQD2jK1-lWnS-QDNLtBmCMD9NFomjZneXQD2jK1-lWnS-QDNLtBmCMD9NFomjZneXQD2jK1-lWnS-QDNLtBmCMD9NFomjZneXQD2jK1-lWnS-QDNLtBmCMD9NFomjZneXQD2jKYBcc3lSITesVQT9YTQ5IDJz-OmcMVEeAss1QKelJ6WdQtwNKYekICqeZCpfs6edRU598b2AsleLRHz1YkROHUmruoxH10e6suH4YkzHVlTj3_zPVvRdFkEenbNVITSUIk4sFlZetuAuWH7aRb3-MoQedOrUYuROJbHD8s2ZtuAuWH7aRb3-MoQe6D0SACWSMlItAoR6tuAuWH7aRb3-MoQe62JaJClds2I7Q9fOtCS6HIJDMTxIFsYLumYSQkymVO42wmqZJ0xcM5QgsVmjRTmj-CzOFCTUHCHYVTNUUmeuAzzs3n76WsxP-DYOtCeTH6k5w0YC1YeWV5yr3P76WsxP-DYOtCeTHTMEVbwAV0yoRW94Q176WsxP-DYOtCeTHuiLRkpD3kruMBfv3sy1U0NkTVe7sbxI1KCIqOqlJrJ7QXzuQuZ0HOVnjsEuWOquHO5BWulkJuln3jS2quWnWGg6-uA0WOaCWkFvcO30JuVuJt74WrKwtZFZKCd_G5tVL6Ad_-wlm8U1aoefEiM0qx7mva3mqalbF3jE7cGKgvTt3BtiIUbq9aUDe9dP4QUF9fC6lU5DLFLWJFgnWkVSJk3o-a9SWOaSWk_NJOATrA3lr_ZcJgs5WUgjdbxOtKp-wP-5QD0NRorztBTPFn2vR6qjdKyatKwBFP-ZhCJ9RnNvw8aB36RutbwNZPeOwUVj3DI-hCpNF1NGFIaBRDNStbrNdo773oTOtDHawnSOFKQL3HJGhDJjFcfGZoQ73CNLQc-gRCEN3bePtBfyhDxzF1fXZ6W7MUYCtD4-3cS7Rb9LMdmjhDS-3cfBZUq7MoRNtDu7hCN9wnNXwBGBFvYG31f74DSXtKevQb8uMC2vtKN-3MJX3UVNFCTP7CyaW12-wD8uMOp9tKz0JMJXQDENFCea7CyB312-F6cuMb2LtKz0w-JXQCaNF6pO5ceBRCZjFCUvhCeP3PN-FB0BMC2Gtbzn51eaIc2CIKKuQCmCtUROF4JuQDGNwvpT76JaQ12C3DcuQ6rSI1N0FHGBQDSbtvpjePeawbljwKdyh6mSI1NCR4JSM126RC9j4KyCRn203KDuQKYCtUpa3hJS3UQNwK7j4Dm7tURGIc-7wDlNwvmPtXSTRn2CI6Qj_CxntUmvIP--Fb3NQKeP3hJ6M6w63CNn76wgQ12nQDcuwUJftUr6wMJTQ6ENQoSP76pB3CWjQCvyRsENQbzntXfX312nR6Ej_oJutUT9F1-vQC0NIKN6tXwBQ60NIvwj76zzF12ZtouCQnS9wK0LwBJjQ6lNM6pvvawIEYNXqmb4UoLrKPxMENzQxcmvrsVC-Al0JaA6rs8Iqaqmqkq0JjZursAnHOWnvalSWGACrq5jWsASJuACJjLkqsVlJa";if($_ts.lcd)$_ts.lcd();</script><script type="text/javascript" charset="utf-8" src="/uGSqONJqK5dW/a3WR3e2eYz9y.276d3fc.js" r='m'></script><script src="https://www.189.cn/wap/ct-web-reporter.min.js"></script>
+	<script type="text/javascript">
+		window.$app_id = 'appyy_H5';
+		if (CT_REPORT && typeof CT_REPORT === "function"){
+			CT_REPORT({
+				domain: 'https://www.189.cn/cteye/report/web',
+				filterUrl:['/api/v1/report/web'],
+				add:{
+					appId:'96e2355d2eefb3c24261'
+				}
+			})
+		}
+	</script>
+	<script src="https://www.189.cn/wapactivity/JinDouMall/js/jquery-1.10.2.min.js"></script>
+	<script src="https://www.189.cn/wapactivity/JinDouMall/js/swiper.min.js"></script>
+	<script src="https://www.189.cn/wapactivity/JinDouMall/js/awardRotate.js"></script>
+	<script src="https://www.189.cn/wapactivity/JinDouMall/theNewVersion/js/jquery.liMarquee.js"></script>
+	<script src="https://www.189.cn/wapactivity/JinDouMall/theNewVersion/js/parabola.js"></script>
+	<script src="https://www.189.cn/wapactivity/JinDouMall/js/tools_wapactivity_jindou_encrypt_hm.js"></script>
+	<script src="https://www.189.cn/wapactivity/common/js/aes.js"></script>
+	<style type="text/css">
+		.go-top{
+				display: none;
+				width: 2rem;
+				font-size: 0;
+				position: fixed;
+				bottom: 2rem;
+				right: 0.5rem;
+				z-index: 2;
+		}
+		.go-top img{
+				display: block;
+				width: 100%;
+		}
+		.empty_gray {
+			background: url(https://www.189.cn/wapactivity/JinDouMall/260713/img/img_1.png) no-repeat center center;
+			background-size: 60%;
+			border-radius: 5px;
+		}
+	</style>
+	<script type="text/javascript">
+		var JinDouMall = {
+			data: tools.getParam() || {},//截参，获取ticket
+			sessData: JSON.parse(sessionStorage.getItem('data')) || {},//获取sessionStorage里的data数据
+			loginData: JSON.parse(sessionStorage.getItem('sessionData')),//获取统一登录存储值
+			bRotate: false, //转盘转动锁
+			bRotateMonth: false, //月度转盘转动锁
+			oneMoreTime: 'no', //是否是首次抽奖
+			mallCode: '', //抽奖编码
+			mallInfo: '', //抽奖信息
+			mallInfoMonth: '', //月度抽奖信息
+			userMaxType: '', //最大抽奖次数
+			userType: '',//本异网
+			provinceCode: '',//省份编码
+			unsub: '',//消息提醒内容
+			mess: '',//消息提醒方式，设置还是推送
+			flag: true, //抽奖锁
+			//xhrStatus:'',//token失效提示
+			clientType: '0',//判断iOS 安卓 wap
+			subType: '', // 区分安卓和鸿蒙
+			shopId: "20001",
+			pageUrl: encodeURIComponent(window.location.href),//转码页面地址
+			pageIndex: 1,//当前第几页
+			pageFlag: true,//分页锁
+			clickCode: null,//已知点击tab标识
+			Order: '1',//一级tab标识
+			tabOrder: '',//二级tab标识
+			pullDownFlag: true,//下拉至好物锁
+			timer: null,//金豆数和失效金豆数滚动定时器
+			jdChangeFlag: true,//金豆数和失效金豆数滚动flag
+			consumeNum: '',//每次消耗金豆数
+			jdTotalNum: '',//金豆总数
+			cjNum: 0,//抽奖次数
+			zjPrizeType: '',//中奖奖品分
+			zjPrizeTypeMonth: '',//中奖奖品
+			goodsList: [],//好物列表
+			recomList: [],//推荐列表
+			levelOneTitle: '',//一级标题，插码用
+			monthFail: 0,//月度失败次数
+			monthChance: 0,//月度转盘抽奖次数
+			dzpmycsUrl: '',//大转盘没次数的图标
+			newTaskList: [], //任务列表
+			hwsbList: [],
+			esyxList: [],
+			spclList: [],
+			qtspList: [],
+			init: function () {
+				//屏幕自适应
+				(function (global) {
+					function remChange() {
+						document.documentElement.style.fontSize = 20 * document.documentElement.clientWidth / 375 + 'px';
+					}
+					remChange();
+					global.addEventListener('resize', function () {
+						remChange();
+						//折叠/展开、旋转屏幕时，若转盘弹框正在展示需按新视口重新缩放
+						if (window.JinDouMall && JinDouMall.resizeTurnTable) {
+							JinDouMall.resizeTurnTable();
+						}
+					}, false);
+				})(window);
+				// 大屏/折叠屏转盘弹框等比缩放：尽早注册显隐监听，不依赖登录接口成功与否，
+				// 保证弹框任何时机展示（含登录前/接口异常场景）都能触发缩放
+				JinDouMall.observeTurnTable();
+				const clientType = tools.isClient()
+				// 20001=wap，20002=安卓，20004=ios，20066=鸿蒙, 20025=微信小程序
+				// 1 android客户端，2  ios客户端，0  wap页面  4：鸿蒙
+				if (clientType == '1') {
+					JinDouMall.clientType = '1'
+					JinDouMall.subType = '1'
+					JinDouMall.shopId = "20002"
+				} else if (clientType == '2') {
+					JinDouMall.clientType = '2'
+					JinDouMall.subType = '0'
+					JinDouMall.shopId = "20004"
+				} else if (clientType == '4') {
+					JinDouMall.clientType = '1'
+					JinDouMall.subType = '2'
+					JinDouMall.shopId = "20066"
+				}
+				// &channelValue=P126104&isCTWX=true
+				if (JinDouMall.data.channelValue == 'P126104' && JinDouMall.data.isCTWX == 'true') {
+					JinDouMall.shopId = '20025'
+				}
+				//shield  true屏蔽  false允许
+				//注意：URL 截参得到的是字符串，"false" 直接传给 keycodes 不会等于布尔 false，仍会判定为需要屏蔽
+				//这里显式判断：仅当 shield 明确为 'false' 时允许调试，未传或其它值默认屏蔽（与线上默认屏蔽行为一致）
+				keycodes(JinDouMall.data.shield !== 'false');//禁用查看代码
+				JinDouMall.whereFrom(); //从哪儿来
+			},
+			//从哪儿来
+			whereFrom: function () {
+				//ticket统一登录
+				//存灰度
+				JinDouMall.sessData.version = JinDouMall.data.version
+				sessionStorage.setItem('data', JSON.stringify(JinDouMall.sessData));//保存数据
+				if (tools.getPhoneType() == '4' || tools.getPhoneType() == '5') {//鸿蒙，隐藏分享按钮
+					$('.i-share').hide();
+				}
+				//判断是否是ticket过来登录的
+				if (!tools.isNull(JinDouMall.data.ticket) && JinDouMall.data.ticket !== '$ticket$' && JinDouMall.data.ticket !== '%24ticket%24') {
+					if (!tools.isNull(JinDouMall.loginData) && !tools.isNull(JinDouMall.loginData.token)) {//缓存中是否有token
+						JinDouMall.inputInfo();// 双清单录入接口
+						//下面代码相当于ticket进来的
+						//开始
+						JinDouMall.judgeVersion();//判断版本号
+						JinDouMall.ticketLogin();
+						JinDouMall.addEvent();
+						//ticket进来的结束
+					} else {
+						let loginParam = {
+							ticket: JinDouMall.data.ticket,//ticket(谁跳登录谁提供)
+							backUrl: JinDouMall.pageUrl,//回调地址(谁跳登录谁提供)
+							platformCode: 'P201010301',//平台编码(谁跳登录谁提供)
+							loginType: 2//loginType上一个页面的标识 1-短信验证码登录 2-Ticket登录 3-免密登录
+						}
+						JinDouMall.loginUrlFun(loginParam);//登陆并跳转接口
+					}
+				}
+			},
+			//登陆接口
+			loginUrlFun: function (loginParam) {
+				loginParam = tools.encrypt(JSON.stringify(loginParam))
+				$.ajax({
+					url: window.location.origin + "/unified/user/login",
+					type: "POST",
+					cache: false,
+					async: true,
+					contentType: "application/json;charset=utf-8",
+					dataType: "json",
+					headers: {
+						"fcode": 'p201041201',
+						"methodCode": 'I00002'
+					},
+					data: loginParam,
+					success: function (data) {
+						if (data.code == 0) {
+							var tokenBiz = {
+								token: data.biz.token
+							}
+							sessionStorage.setItem('sessionData', JSON.stringify(tokenBiz));//保存数据token
+							JinDouMall.loginData = tokenBiz;
+							JinDouMall.inputInfo();// 双清单录入接口
+							//插码
+							//下面代码相当于ticket进来的
+							//开始
+							JinDouMall.judgeVersion();//判断版本号
+							JinDouMall.ticketLogin();
+							JinDouMall.addEvent();
+							//ticket进来的结束
+						} else {
+
+						}
+					}
+				});
+			},
+			//双清单录入接口
+			inputInfo: function () {
+				var deviceIdentifier = ''
+				if (JinDouMall.clientType == '2') {//ios
+					deviceIdentifier = 'UUID'
+				} else if (JinDouMall.clientType == '1') {//安卓
+					deviceIdentifier = 'Android ID'
+				}
+				var array = [{
+					sceneCode: '01',
+					infoCode: '0101',
+					targetCode: '010101',
+					sceneContent: deviceIdentifier
+				},{
+					sceneCode: '01',
+					infoCode: '0102',
+					targetCode: '010101',
+					sceneContent: ''
+				}]
+				$.ajax({
+					url: window.location.origin + "/gateway/function/double/doubleInforEntry",
+					type: "POST",
+					cache: false,
+					async: true,
+					data: JSON.stringify(array),
+					contentType: "application/json;charset=utf-8",
+					dataType: "json",
+					headers: {
+						"Authorization": "Bearer " + JinDouMall.loginData.token + "",
+						"dzqd-version": JinDouMall.sessData.version,
+						"fcode": 'p201041201',
+						"methodCode": 'I00004'
+					},
+					statusCode: {
+						401: function () {//token失效判断，跳转登录
+							// window.location = window.location.origin + '/Unifine/Unifine.html?platformCode=P201042201&ticket='+JinDouMall.data.ticket+'&backUrl='+JinDouMall.pageUrl+'&isClient='+JinDouMall.isClient;
+						}
+					},
+					success: function (data) {
+						if (data.code == 0) {
+
+						}
+					}
+				});
+			},
+			//单点接口
+			ticketLogin: function () {
+				$.ajax({
+					url: window.location.origin + "/gateway/golden/api/queryInfo",
+					type: "GET",
+					cache: false,
+					async: true,
+					contentType: "application/json;charset=utf-8",
+					dataType: "json",
+					headers: {
+						"Authorization": "Bearer " + JinDouMall.loginData.token + "",
+						"dzqd-version": JinDouMall.sessData.version,
+						"fcode": 'p201041201',
+						"methodCode": 'I00004'
+					},
+					statusCode: {
+						401: function () {//token失效判断，跳转登录
+							// window.location = window.location.origin + '/Unifine/Unifine.html?platformCode=P201042201&ticket='+JinDouMall.data.ticket+'&backUrl='+JinDouMall.pageUrl+'&isClient='+JinDouMall.isClient;
+						}
+					},
+					success: function (data) {
+						if (data.code == 0) {
+							sessionStorage.setItem('data', JSON.stringify($.extend(JinDouMall.sessData, data.biz)));//保存数据
+							JinDouMall.jdChange(data.biz.amountList);//金豆数和失效金豆数切换
+							JinDouMall.tobFn(data.biz.amountList);//提示框
+							JinDouMall.sessData.sessionid = data.biz.sessionid;
+							sessionStorage.setItem('data', JSON.stringify(JinDouMall.sessData));
+							$('.luck-cfs').html(data.biz.amountTotal);//金豆总数
+							if (data.biz.iconUrl) {
+								JinDouMall.dzpmycsUrl = data.biz.iconUrl;//没次数大转盘图标
+							}
+							JinDouMall.jdTotalNum = data.biz.amountTotal;//金豆总数
+							JinDouMall.userType = data.biz.userType;//本异网
+							JinDouMall.provinceCode = data.biz.provinceCode;//省份编码
+							JinDouMall.getTaskList();//(任务列表)
+							// 16=好物速报、17=二手优品精选、18=视频彩铃专区、19=模块4
+							JinDouMall.goodsRecommend(16);
+							JinDouMall.goodsRecommend(17);
+							JinDouMall.goodsRecommend(18);
+							JinDouMall.goodsRecommend(19);
+							JinDouMall.navList();//(一级tab)
+							//本网 是 月度，展示月度
+							if(JinDouMall.userType == '1' && JinDouMall.data.month == 'open'){ //本网 链接月度
+								JinDouMall.queryMonthTurnTable();//月度大转盘
+							}else if (data.biz.firstVisit === 'true') {//异网或者链接不是月度 不展示月度，去加载日常大转盘
+								JinDouMall.bigTurnTable();//大转盘
+							} else { // 初始化抽奖次数和单次消耗
+								JinDouMall.initTurnTable()
+							}
+							//大屏（横屏/平板/大屏投放）转盘等比缩放适配：
+							//日常大转盘 .luck-sssq 与月度大转盘 .luck-month 均按 375 设计稿 rem 放大，
+							//宽屏下盘体会超出视口导致截断。这里在弹窗显示/隐藏与窗口尺寸变化时，
+							//对弹窗内部内容做整体等比缩放，保证转盘完整展示在可视区域内。
+							JinDouMall.resizeTurnTable();
+							JinDouMall.observeTurnTable();
+							chinatelecom.track('pageViewEvent', {
+								page_flag: JinDouMall.jdTotalNum,
+								pit_page_id: "jdsc_sy",
+								pit_page_name: "金豆商城首页",
+								track_id: "70177775"
+							});
+						} else {
+							//window.location.href = window.location.origin + '/JinDouMall/JinDouMall_error.html';
+						}
+					}
+				});
+			},
+			//好物速报
+			goodsRecommend: function (order) {
+				$.ajax({
+					url: window.location.origin + "/gateway/golden/goldGoods/goodsRecommend?order=" + order,
+					type: "GET",
+					cache: false,
+					async: true,
+					contentType: "application/json;charset=utf-8",
+					dataType: "json",
+					headers: {
+						"Authorization": "Bearer " + JinDouMall.loginData.token + "",
+						"dzqd-version": JinDouMall.sessData.version,
+						"fcode": 'p201041201',
+						"methodCode": 'I00001'
+					},
+					timeout: 5000,
+					statusCode: {
+						401: function () {//token失效判断，跳转登录
+							// window.location = window.location.origin + '/Unifine/Unifine.html?platformCode=P201042201&ticket='+JinDouMall.data.ticket+'&backUrl='+JinDouMall.pageUrl+'&isClient='+JinDouMall.isClient;
+						}
+					},
+					success: function (data) {
+						if (data.code == 0) {
+							JinDouMall.goodsRecommendContent(order, data.biz);//渲染好物速报
+						} else {
+							console.log('没有配置销售品');
+						}
+					},
+					error: function (xhr, status) {
+						if (status === 'timeout') {
+							console.log('请求超时');
+						}
+					}
+				})
+			},
+			//好物速报渲染
+			goodsRecommendContent: function (order, data) {
+				// data.biz.recommend.floorItems
+				if (data.recommend) {
+					//改背景图片
+					if (!tools.isNull(data.recommend.backPic)) {
+						$('.index-box .hd-banner').css({ 'background-image': 'url(' + data.recommend.backPic + ')' })
+					}
+					let hwsbHtml = ""
+					// 16 好物速报 17 二手优品精选 18 视频彩铃专区 19 模块4	
+					if (order === 16) {
+						JinDouMall.hwsbList = data.recommend.floorItems || []
+						for (let i = 0; i < JinDouMall.hwsbList.length; i++) {
+							const item = JinDouMall.hwsbList[i]
+							const trackCfg = {
+								utm_as:"好物速报",
+								bd_scence_id:"",
+								pit_location:"位置7_" + (i + 1),
+								pit_name: item.title,
+								pit_page_id:"jdsc_sy",
+								pit_page_name:"金豆商城首页",
+								track_id:"57071561"
+							}
+							hwsbHtml += '<div class="swiper-slide"'
+							hwsbHtml += ' data-track=\'' + JSON.stringify(trackCfg) + '\''
+							hwsbHtml += ' data-android-type="' + item.androidSkipType + '" data-android-url="' + item.androidSkipAddress + '"'
+							hwsbHtml += ' data-ios-type="' + item.iosSkipType + '" data-ios-url="' + item.iosSkipAddress + '">'
+							hwsbHtml += '<div class="img"><img src="'  + item.iconUrl + '" alt=""></div>'
+							hwsbHtml += '<p class="remark"><span class="num">' + item.title + '</span>' + item.subTitle + '</p>'
+							hwsbHtml += '</div>'
+						}
+						$('#hwsbTitle').html(data.recommend.title)
+						$('#hwsbBox').html(hwsbHtml)
+						// 好物速报切换
+						var swiper = new Swiper(".zq-swiper", {
+							slidesPerView: 'auto',
+							loop: true,
+							autoplay: {
+									delay: 3000,//1秒切换一次
+									disableOnInteraction: false,
+									pauseOnMouseEnter: false,
+							},
+							spaceBetween: 0,
+						});
+					} else if (order === 17) {
+						JinDouMall.esyxList = data.recommend.floorItems || []
+						for (let i = 0; i < JinDouMall.esyxList.length; i++) {
+							const item = JinDouMall.esyxList[i]
+							const trackCfg = {
+								utm_as: "二手优品精选",
+								bd_scence_id:"",
+								pit_location:"位置4_" + (i + 1),
+								pit_name: item.title,
+								pit_page_id:"jdsc_sy",
+								pit_page_name:"金豆商城首页",
+								track_id:"49218072"
+							};
+							hwsbHtml += '<li'
+							hwsbHtml += ' data-track=\'' + JSON.stringify(trackCfg) + '\''
+							hwsbHtml += ' data-android-type="' + item.androidSkipType + '" data-android-url="' + item.androidSkipAddress + '"'
+							hwsbHtml += ' data-ios-type="' + item.iosSkipType + '" data-ios-url="' + item.iosSkipAddress + '">'
+							hwsbHtml += '<div class="img"><img src="'  + item.iconUrl + '" alt=""></div>'
+							hwsbHtml += '<p class="remark"><span class="num">' + item.title + '</span>' + item.subTitle + '</p>'
+							hwsbHtml += '</li>'
+						}
+						$('#esyxTitle').html(data.recommend.title)
+						$('#esyxBox').html(hwsbHtml)
+					} else if (order === 18) {
+						JinDouMall.spclList = data.recommend.floorItems || []
+						for (let i = 0; i < JinDouMall.spclList.length; i++) {
+							const item = JinDouMall.spclList[i]
+							const trackCfg = {
+								utm_as: "视频彩铃专区",
+								bd_scence_id:"",
+								pit_location:"位置4_" + (i + 1),
+								pit_name: item.title,
+								pit_page_id:"jdsc_sy",
+								pit_page_name:"金豆商城首页",
+								track_id:"49218072"
+							};
+							hwsbHtml += '<li'
+							hwsbHtml += ' data-track=\'' + JSON.stringify(trackCfg) + '\''
+							hwsbHtml += ' data-android-type="' + item.androidSkipType + '" data-android-url="' + item.androidSkipAddress + '"'
+							hwsbHtml += ' data-ios-type="' + item.iosSkipType + '" data-ios-url="' + item.iosSkipAddress + '">'
+							hwsbHtml += '<div class="img"><img src="'  + item.iconUrl + '" alt=""></div>'
+							hwsbHtml += '<p class="remark"><span class="num">' + item.title + '</span>' + item.subTitle + '</p>'
+							hwsbHtml += '</li>'
+						}
+						$('#spclTitle').html(data.recommend.title)
+						$('#spclBox').html(hwsbHtml)
+					} else if (order === 19) {
+						JinDouMall.qtspList = data.recommend.floorItems || []
+						for (let i = 0; i < JinDouMall.qtspList.length; i++) {
+							const item = JinDouMall.qtspList[i]
+							const trackCfg = {
+								utm_as: "",
+								bd_scence_id:"",
+								pit_location:"位置4_" + (i + 1),
+								pit_name: item.title,
+								pit_page_id:"jdsc_sy",
+								pit_page_name:"金豆商城首页",
+								track_id:"49218072"
+							};
+							hwsbHtml += '<li'
+							hwsbHtml += ' data-track=\'' + JSON.stringify(trackCfg) + '\''
+							hwsbHtml += ' data-android-type="' + item.androidSkipType + '" data-android-url="' + item.androidSkipAddress + '"'
+							hwsbHtml += ' data-ios-type="' + item.iosSkipType + '" data-ios-url="' + item.iosSkipAddress + '">'
+							hwsbHtml += '<div class="img"><img src="'  + item.iconUrl + '" alt=""></div>'
+							hwsbHtml += '<p class="remark">' + item.title + '</p>'
+							hwsbHtml += '</li>'
+						}
+						$('#qtspBox').html(hwsbHtml)
+					}
+				}
+			},
+			//单独调ticket接口
+			tobAjax: function () {
+				$.ajax({
+					url: window.location.origin + "/gateway/golden/api/queryInfo",
+					type: "GET",
+					cache: false,
+					async: true,
+					contentType: "application/json;charset=utf-8",
+					dataType: "json",
+					headers: {
+						"Authorization": "Bearer " + JinDouMall.loginData.token + "",
+						"dzqd-version": JinDouMall.sessData.version,
+						"fcode": 'p201041201',
+						"methodCode": 'I00004'
+					},
+					statusCode: {
+						401: function () {//token失效判断，跳转登录
+							// window.location = window.location.origin + '/Unifine/Unifine.html?platformCode=P201042201&ticket='+JinDouMall.data.ticket+'&backUrl='+JinDouMall.pageUrl+'&isClient='+JinDouMall.isClient;
+						}
+					},
+					success: function (data) {
+						if (data.code == 0) {
+							//提示框
+							JinDouMall.tobFn(data.biz.amountList);
+						}
+					}
+				})
+			},
+			//金豆数和失效金豆数切换
+			jdChange: function (amountList) {
+				if (JinDouMall.timer) clearInterval(JinDouMall.timer);
+				if (!$.isEmptyObject(amountList)) {//消息列表不为空
+					$.each(amountList, function (i, item) {
+						if (amountList[i].type == 3) {//这条是失效金豆
+							$('#myJdNum2').html(amountList[i].amount);
+						}
+					})
+				} else {
+					$('#myJdNum').html('0');
+				}
+				JinDouMall.timer = setInterval(function () {
+					if (JinDouMall.jdChangeFlag) {
+						$('.luck-jdszmx').show();
+						$('.jd_deadline').hide();
+					} else {
+						$('.luck-jdszmx').hide();
+						$('.jd_deadline').show();
+					}
+					JinDouMall.jdChangeFlag = !JinDouMall.jdChangeFlag
+				}, 3000)
+			},
+			//tob提示
+			tobFn: function (amountList) {
+				if (!$.isEmptyObject(amountList)) {//消息列表不为空
+					if (amountList.length == 1 && amountList[0].type == 3 && amountList[0].amount == 0) {
+						//如果列表只有一条，这条是失效金豆，数量为0 那么提示栏不展示
+						$('.bot-tips').hide();
+						// $('.index-box .jd-box').css({ 'height': '3.7rem' });
+					} else {
+						$('.bot-tips').show();
+						// $('.index-box .jd-box').css({ 'height': '5.7rem' });
+						let scollHtml = '';
+						$.each(amountList, function (i, item) {
+							//1-增加金豆，2-扣减金豆，3-即将失效金豆
+							if (amountList[i].type == 3 && amountList[i].amount != 0) {//3-即将失效金豆放前面  且数量不为0时展示着栏
+								scollHtml += '<p>[通知] 本月底预计失效金豆' + amountList[i].amount + '个，记得及时兑换使用哦~</p>';
+							} else if (amountList[i].type == 1) {//1-增加金豆
+								scollHtml += '<p class="luck-bot-detail" jumpType="1">[通知] ' + amountList[i].amount + '金豆已到账，余额更新可能会有延迟，请稍候</p>';
+							} else if (amountList[i].type == 2) {//2-扣减金豆
+								scollHtml += '<p class="luck-bot-detail" jumpType="2">[通知] 您成功兑换' + amountList[i].activitiesName + '个金豆，点击使用抢占优惠福利！</p>';
+							}
+						})
+						$('#tips').html(scollHtml);
+						$('#tips').liMarquee('destroy');
+						$('#tips').liMarquee({
+							runshort: false,
+							hoverstop: false,
+							scrollamount: 50
+						});
+						//详情按钮点击
+						$('.luck-bot-detail').off('click').on('click', function () {
+							if ($(this).attr('jumpType') == '1') {//1-收支记录
+								//(1:金豆收支 2:权益兑换 3：商城兑换 4：抽奖奖品）
+								if (window.location.origin == 'http://wapact.zsc.189.cn' || window.location.origin == 'https://wapact.zsc.189.cn') {//测试
+									if (JinDouMall.clientType == '1') {//安卓
+										CtclientJS.goLink('5', 'http://wapsidedevsz.zsc.189.cn/resources/dist/recordsNew.html?ticket=$ticket$&type=1', '');
+									} else if (JinDouMall.clientType == '2') {//ios
+										goLink('5', 'http://wapsidedevsz.zsc.189.cn/resources/dist/recordsNew.html?ticket=$ticket$&type=1', '');
+									} else {
+										JinDouMall.wapTicketJump('http://wapsidedevsz.zsc.189.cn/resources/dist/recordsNew.html?ticket=$ticket$&type=1');
+									}
+								} else {
+									if (!tools.isNull(JinDouMall.sessData.version)) {//gray不为空，是灰度
+										if (JinDouMall.clientType == '1') {//安卓
+											CtclientJS.goLink('5', 'https://wappark.189.cn/resources/dist/recordsNew.html?ticket=$ticket$&type=1', '');
+										} else if (JinDouMall.clientType == '2') {//ios
+											goLink('5', 'https://wappark.189.cn/resources/dist/recordsNew.html?ticket=$ticket$&type=1', '');
+										} else {
+											JinDouMall.wapTicketJump('https://wappark.189.cn/resources/dist/recordsNew.html?ticket=$ticket$&type=1');
+										}
+									} else {//生产
+										if (JinDouMall.clientType == '1') {//安卓
+											CtclientJS.goLink('5', 'https://wappark.189.cn/resources/dist/recordsNew.html?ticket=$ticket$&type=1', '');
+										} else if (JinDouMall.clientType == '2') {//ios
+											goLink('5', 'https://wappark.189.cn/resources/dist/recordsNew.html?ticket=$ticket$&type=1', '');
+										} else {
+											JinDouMall.wapTicketJump('https://wappark.189.cn/resources/dist/recordsNew.html?ticket=$ticket$&type=1');
+										}
+									}
+								}
+							} else if ($(this).attr('jumpType') == '2') {//2-兑换记录，
+								//(1:金豆收支 2:权益兑换 3：商城兑换 4：抽奖奖品）
+								if (window.location.origin == 'http://wapact.zsc.189.cn' || window.location.origin == 'https://wapact.zsc.189.cn') {//测试
+									if (JinDouMall.clientType == '1') {//安卓
+										CtclientJS.goLink('5', 'http://wapsidedevsz.zsc.189.cn/resources/dist/recordsNew.html?ticket=$ticket$&type=3', '');
+									} else if (JinDouMall.clientType == '2') {//ios
+										goLink('5', 'http://wapsidedevsz.zsc.189.cn/resources/dist/recordsNew.html?ticket=$ticket$&type=3', '');
+									} else {
+										JinDouMall.wapTicketJump('http://wapsidedevsz.zsc.189.cn/resources/dist/recordsNew.html?ticket=$ticket$&type=3');
+									}
+								} else {
+									if (!tools.isNull(JinDouMall.sessData.version)) {//gray不为空，是灰度
+										if (JinDouMall.clientType == '1') {//安卓
+											CtclientJS.goLink('5', 'https://wappark.189.cn/resources/dist/recordsNew.html?ticket=$ticket$&type=3', '');
+										} else if (JinDouMall.clientType == '2') {//ios
+											goLink('5', 'https://wappark.189.cn/resources/dist/recordsNew.html?ticket=$ticket$&type=3', '');
+										} else {
+											JinDouMall.wapTicketJump('https://wappark.189.cn/resources/dist/recordsNew.html?ticket=$ticket$&type=3');
+										}
+									} else {//生产
+										if (JinDouMall.clientType == '1') {//安卓
+											CtclientJS.goLink('5', 'https://wappark.189.cn/resources/dist/recordsNew.html?ticket=$ticket$&type=3', '');
+										} else if (JinDouMall.clientType == '2') {//ios
+											goLink('5', 'https://wappark.189.cn/resources/dist/recordsNew.html?ticket=$ticket$&type=3', '');
+										} else {
+											JinDouMall.wapTicketJump('https://wappark.189.cn/resources/dist/recordsNew.html?ticket=$ticket$&type=3');
+										}
+									}
+
+								}
+							}
+						})
+					}
+				}
+			},
+			//大转盘展示判断
+			zpShowOrHide: function () {
+				//if (JinDouMall.jdTotalNum >= 20) {//账户金豆>=20时
+				if (JinDouMall.jdTotalNum >= JinDouMall.consumeNum) {//账户金豆>=20时
+					if (JinDouMall.cjNum > 0) {//且金豆大转盘可抽取剩余次数>0
+						//正常展示金豆大转盘抽取图标
+						//由于大转盘关闭动效，很多div被隐藏了，需要展示出来
+						$('#end_dom').removeClass('hideAnimate');//消除这个class名，右上角抽奖小图标正常展示
+						$('.luck-sssq').removeClass('opc');//消除这个class名，不然背景色受影响
+						$('.tr-close').show();//关闭按钮展示
+						$('.title-img').show();//关闭图片展示
+						$('.zp-desc').show();//我的金豆数展示
+						$('.zp_box').removeClass('moveAnimate');//移除这个class名，不然动效没效果
+						$('.zp_box').css({'left':'0','top':'0'});//归位
+						$('.zp-more').show();//抽奖规则展示
+						$('.zp-btn').show();//抽奖按钮展示
+						$('.luck-sssq').show();//抽奖弹框展示
+						$('.pan').css({ 'transform': 'rotate(0deg)' });//归位一下
+						$('.i-cj').show();//大转盘tab展示
+						$('.zp-btn').show();//立即抽奖
+						$('.zp-btn-box').hide();// 查看奖品、继续抽奖
+						$('.zpOrqd').html('幸运大转盘');
+						chinatelecom.track('pageViewEvent', {
+							pit_page_id: "jdsc_xydzp",
+							pit_page_name: "幸运大转盘",
+							track_id: "15380078"
+						});
+					} else {
+						//不展示金豆大转盘抽取图标
+						if (JinDouMall.dzpmycsUrl) {
+							$("#xydzp").attr("src", JinDouMall.dzpmycsUrl)
+						}
+						$('.luck-sssq').hide();//抽奖弹框隐藏
+						const endDom = $('#end_dom')
+						if(JinDouMall.monthChance >= 1){
+							// $('.i-cj').show();//大转盘入口展示
+							endDom.attr('src', endDom[0].dataset.commonSrc)
+							$('.zpOrqd').html('幸运大转盘');
+						}else{
+							// $('.i-cj').hide();//大转盘tab隐藏
+							endDom.attr('src', JinDouMall.dzpmycsUrl)
+							$('.zpOrqd').html('天天签到');
+						}
+					}
+				} else {//账户金豆<20时
+					//不展示金豆大转盘抽取图标
+					$('.luck-sssq').hide();//抽奖弹框隐藏
+					// $('.i-cj').hide();//大转盘tab隐藏
+					$('#end_dom').attr('src', JinDouMall.dzpmycsUrl)
+					$('.zpOrqd').html('天天签到');
+				}
+			},
+			//判断版本号
+			judgeVersion: function () {
+				if (JinDouMall.clientType == '1') {//安卓
+					var version = navigator.userAgent.toLocaleLowerCase().substr(9, 5);//9.2.0
+					//version.substr(0,1);//9
+					//version.substr(2,1);//2
+					if (version.substr(0, 1) >= 9 && version.substr(2, 1) >= 2) {
+						JinDouMall.addFootPrint();
+					}
+				} else if (JinDouMall.clientType == '2') {//IOS
+					JinDouMall.addFootPrint();
+				}
+			},
+			// 插入足迹
+			addFootPrint: function () {
+				function saveFootPrint(footPrint) {
+					window.location.href = "objc://saveFootPrint?footPrint=" + encodeURIComponent(footPrint);
+				}
+				var footPrint = {
+					"classify": "4",//分类ID（1：服务、2：宝贝、3：直播、4：活动）
+					"footPrintId": "20211108007",//足迹ID（H5页面用分配的足迹ID、原生页面用本地页面ID、直播类型足迹ID用直播间ID+期次）
+					"link": window.location.origin + "/JinDouMall/JinDouMall_luckDraw.html?ticket=$ticket$",//跳转链接
+					"linkType": "5",//跳转类型
+					"title": "金豆让你躺着省钱",//标题
+					"subTitle": "话费、水电煤缴费，样样省钱~",//副标题
+					"icon": "https://www.189.cn/wapactivity/JinDouMall/img/footprint_jdsc.png",//图片
+					//"startTime" : str,//开始时间（yyyyMMddHHmmss）
+					//"endTime" : String(parseInt(str) + 300),//结束时间（yyyyMMddHHmmss）
+					"type": "1"//足迹类型（1：长期、2：短期）
+				}
+				footPrint = JSON.stringify(footPrint);
+				if (JinDouMall.clientType == '1') {//安卓
+					CtclientJS.saveFootPrint(footPrint);
+				} else if (JinDouMall.clientType == '2') {//IOS
+					saveFootPrint(footPrint);
+				} else {
+				}
+			},
+			//分类列表(一级二级tab)
+			navList: function () {
+				$.ajax({
+					url: window.location.origin + "/gateway/golden/goldGoods/getTypeList?userType=" + JinDouMall.userType + "&shopId=" + JinDouMall.shopId,
+					type: "GET",
+					cache: false,
+					async: true,
+					contentType: "application/json;charset=utf-8",
+					dataType: "json",
+					headers: {
+						"Authorization": "Bearer " + JinDouMall.loginData.token + "",
+						"dzqd-version": JinDouMall.sessData.version,
+						"fcode": 'p201041201',
+						"methodCode": 'I00002'
+					},
+					timeout: 5000,
+					statusCode: {
+						401: function () {//token失效判断，跳转登录
+							// window.location = window.location.origin + '/Unifine/Unifine.html?platformCode=P201042201&ticket='+JinDouMall.data.ticket+'&backUrl='+JinDouMall.pageUrl+'&isClient='+JinDouMall.isClient;
+						}
+					},
+					error: function (xhr, type) {
+						if (type == "timeout") {
+							JinDouMall.navListDouDi();
+						}
+					},
+					success: function (data) {
+						if (data.code == 0) {
+							JinDouMall.navListContent(data);
+						} else {
+							JinDouMall.navListDouDi();
+						}
+					}
+				});
+			},
+			// 分类列表(一级二级tab)备用接口
+			navListDouDi: function () {
+				$.ajax({
+					url: window.location.origin + "/gateway/golden/goldGoods/getTypeListDouDi",
+					type: "GET",
+					cache: false,
+					async: true,
+					contentType: "application/json;charset=utf-8",
+					dataType: "json",
+					headers: {
+						"Authorization": "Bearer " + JinDouMall.loginData.token + "",
+						"dzqd-version": JinDouMall.sessData.version,
+						"fcode": 'p201041201',
+						"methodCode": 'I00002'
+					},
+					statusCode: {
+						401: function () {//token失效判断，跳转登录
+							// window.location = window.location.origin + '/Unifine/Unifine.html?platformCode=P201042201&ticket='+JinDouMall.data.ticket+'&backUrl='+JinDouMall.pageUrl+'&isClient='+JinDouMall.isClient;
+						}
+					},
+					success: function (data) {
+						if (data.code == 0) {
+							if (!tools.isNull(data.biz) && !tools.isNull(data.biz.typelist)) {
+								JinDouMall.navListContent(data);
+							} else {
+								myiframe.contentWindow.console.log('兜底分类列表也为空');
+							}
+						}
+					}
+				});
+			},
+			// 分类列表内容
+			navListContent: function (data) {
+				if (tools.isNull(data.biz) || tools.isNull(data.biz.typelist)) {
+					JinDouMall.navListDouDi();//一级列表为空，则调用备用接口
+					return;
+				}
+				//循环一级列表
+				var nList = data.biz.typelist;
+				var nHtml = '';
+				$.each(nList, function (i, item) {
+					if (tools.isNull(nList[i].title)) {
+						JinDouMall.navListDouDi();//一级列表为空，则调用备用接口
+						return;
+					} else {
+						nHtml += '<div class="swiper-slide nav_swiper" sceneId="' + nList[i].sceneId + '" order="' + nList[i].order + '"><div>' + nList[i].title + '</div></div>';
+					}
+				});
+				$('.nav_wrapper').html(nHtml);
+				//goodsTab代表要跳转到哪个tab
+				let sList;//二级列表
+				if(!tools.isNull(JinDouMall.data.goodsTab)){
+					// 1. 核心：筛选 order 属性值等于 JinDouMall.data.goodsTab 的目标div
+					// （order是固定值，这里通过动态变量匹配对应固定值的元素）
+					var targetDiv = $('.swiper-slide.nav_swiper').filter('[order="' + JinDouMall.data.goodsTab + '"]');
+
+					// 2. 选中该元素（执行你需要的选中操作，以下为常见示例）
+					if (targetDiv.length > 0) {
+						targetDiv.addClass('on');
+						JinDouMall.Order = JinDouMall.data.goodsTab
+						//$('.nav_swiper:eq('+(parseInt(JinDouMall.data.goodsTab)-1)+')').addClass('on');//一级列表默认展示第一个
+						//sList = nList[parseInt(JinDouMall.data.goodsTab)-1].secondTab
+						// 1. 获取目标匹配值（转为字符串）
+						var targetOrder = JinDouMall.data.goodsTab + '';
+						// 2. 快速找到匹配order的对象
+						var matchItem = nList.find(function(item) {
+							return item.order === targetOrder;
+						});
+						// 3. 提取secondTab（兼容未找到匹配项的情况）
+						var targetSecondTab = matchItem ? matchItem.secondTab : [];
+						// 4. 输出/使用secondTab
+						sList = targetSecondTab
+
+						// 添加滑动到选中项的逻辑
+						setTimeout(() => {
+							const activeIndex = parseInt(JinDouMall.data.goodsTab) - 1;
+							const slide = navSwiper.slides[activeIndex];
+							if (slide) {
+								const slideLeft = slide.offsetLeft;
+								const slideWidth = slide.clientWidth;
+								const slideCenter = slideLeft + slideWidth / 2;
+
+								navSwiper.setTransition(300);
+								if (slideCenter < navSwiperWidth / 2) {
+									navSwiper.setTranslate(0);
+								} else if (slideCenter > navSwiperMaxWidth) {
+									navSwiper.setTranslate(navSwiperMaxTrans);
+								} else {
+									const nowTlanslate = slideCenter - navSwiperWidth / 2;
+									navSwiper.setTranslate(-nowTlanslate);
+								}
+							}
+						}, 0); // 使用setTimeout确保Swiper已初始化完成
+					} else {
+						$('.hd-list').html('');
+						$('.more-desc').show();
+						$('.more-desc').html("已经到底啦");
+					}
+					// $('.swiper-slide.nav_swiper').each(function() {
+					// 	// 手动判断：当前 order 值 是否与 JinDouMall.data.goodsTab 一致
+					// 	if ($(this).attr('order') == JinDouMall.data.goodsTab) { // 转为字符串避免类型不匹配
+					//
+					// 	}
+					// });
+				}else{
+					$('.nav_swiper:eq(0)').addClass('on');//一级列表默认展示第一个
+					JinDouMall.Order = $('.nav_swiper:eq(0)').attr('order')//一级列表默认存第一个
+					sList = nList[0].secondTab
+				}
+				//循环二级列表
+				if (!$.isEmptyObject(sList)) {
+					let sHtml = '';
+					$.each(sList, function (i, item) {
+						sHtml += '<li class="seLi" tabOrder="' + sList[i].tabOrder + '" data-index="' + i + '">' + sList[i].title + '</li>'
+					})
+					$('.bot_wrapper').html(sHtml);
+					$('.seLi:eq(0)').addClass('on');//二级列表默认展示第一个
+					JinDouMall.tabOrder = $('.seLi:eq(0)').attr('tabOrder')//二级列表默认存第一个
+				} else {
+					$('.bot_wrapper').html('');
+					JinDouMall.tabOrder = 1//没有二级传1
+				}
+				var baseSize = 20 * document.documentElement.clientWidth / 375;
+				var navSwiper = new Swiper('#nav', {
+					freeMode: true,
+					freeModeMomentumRatio: 0.5,
+					slidesPerView: "auto",
+					resistanceRatio: 0,
+					spaceBetween: baseSize * 0.575,
+				});
+				navSwiperWidth = navSwiper.size;
+				navSwiperMaxTrans = navSwiper.maxTranslate();
+				navSwiperMaxWidth = -navSwiperMaxTrans + navSwiperWidth / 2;
+				navSwiper.on('tap', function (e) {
+					slide = this.slides[this.clickedIndex];
+					if (slide) {
+						slideLeft = slide.offsetLeft;
+						slideWidth = slide.clientWidth;
+						slideCenter = slideLeft + slideWidth / 2;
+						navSwiper.setTransition(300);
+						if (slideCenter < navSwiperWidth / 2) {
+							navSwiper.setTranslate(0);
+						} else if (slideCenter > navSwiperMaxWidth) {
+							navSwiper.setTranslate(navSwiperMaxTrans);
+						} else {
+							nowTlanslate = slideCenter - navSwiperWidth / 2;
+							navSwiper.setTranslate(-nowTlanslate);
+						}
+					}
+				})
+
+				//指定参数不为空
+				if(!tools.isNull(JinDouMall.data.goodsTab)){
+					//指定参数有效
+					if (targetDiv.length > 0) {
+						JinDouMall.getGoods();//兑换好物
+					}else{
+						//pullDown=1，下拉至好物，这里只做下滑操作
+						if(JinDouMall.data.pullDown == '1' && !tools.isNull(JinDouMall.data.goodsTab) && JinDouMall.pullDownFlag == true){
+							let baseSize = 20 * document.documentElement.clientWidth / 375;
+							$("html,body").animate({
+								scrollTop: 5 // $('.index-box .hd-box .hd-nav').offset().top - 4 * baseSize + 5
+							}, 300);
+							JinDouMall.pullDownFlag = false
+						}
+					}
+				}else{
+					//参数为空也执行
+					JinDouMall.getGoods();//兑换好物
+				}
+				//成长乐园签到入口，送金豆
+				if (JinDouMall.data.comeFrom == 'czly') {
+					JinDouMall.giveJinDou();
+				}
+				//一级标题
+				$('.nav_swiper').off('click').on('click', function () {
+					if (!$(this).is('.on')) {
+						// $('.hd-list').html('');
+						// $("html,body").animate({//为了解决tab切换后，列表不会置顶问题
+						//   scrollTop: $('.index-box .hd-box .hd-nav').offset().top - 4 * baseSize + 5
+						// }, 300);
+						JinDouMall.pageIndex = 1
+						JinDouMall.clickCode = true  //已经点击tab标识
+						$(this).addClass('on').siblings().removeClass('on');
+						JinDouMall.Order = $(this).attr('order');//点击的是第几个tab的code
+						JinDouMall.pageFlag = true;
+						//循环二级列表
+						if (!$.isEmptyObject(nList[$(this).index()].secondTab)) {
+							var sList = nList[$(this).index()].secondTab
+							var sHtml = '';
+							$.each(sList, function (i, item) {
+								sHtml += '<li class="seLi" tabOrder="' + sList[i].tabOrder + '" data-index="' + i + '">' + sList[i].title + '</li>'
+							})
+							$('.bot_wrapper').html(sHtml);
+							$('.seLi:eq(0)').addClass('on');//二级列表默认展示第一个
+							JinDouMall.tabOrder = $('.seLi:eq(0)').attr('tabOrder')//二级列表默认存第一个
+							// //二级标题
+							$('.seLi').off('click').on("click", function () {
+								if (!$(this).is('.on')) {
+									// $('.hd-list').html('');
+									// $("html,body").animate({//为了解决tab切换后，列表不会置顶问题
+									//   scrollTop: $('.index-box .hd-box .hd-nav').offset().top - 4 * baseSize + 5
+									// }, 300);
+									JinDouMall.pageIndex = 1
+									JinDouMall.clickCode = true  //已经点击tab标识
+									$(this).addClass('on').siblings().removeClass('on');
+									//JinDouMall.tabOrder = $(this).index()+1;//点击的是第几个tab的索引1-3
+									JinDouMall.tabOrder = $(this).attr('tabOrder');
+									JinDouMall.getGoods();//优化新接口
+								}
+							});
+						} else {
+							$('.bot_wrapper').html('');
+							JinDouMall.tabOrder = ''//没有二级传空
+						}
+						JinDouMall.getGoods();//优化新接口
+					}
+					JinDouMall.levelOneTitle = $(this).text()
+					chinatelecom.track('hitEvent', {
+						page_flag: JinDouMall.jdTotalNum,
+						bd_scence_id: $(this).attr('sceneId'),
+						pit_location: "位置5_" + (parseInt($(this).index()) + 1),
+						pit_name: $(this).text(),
+						pit_page_id: "jdsc_sy",
+						pit_page_name: "金豆商城首页",
+						track_id: "72414665"
+					});
+				});
+				//二级标题
+				$('.seLi').off('click').on("click", function () {
+					if (!$(this).is('.on')) {
+						// $('.hd-list').html('');
+						// $("html,body").animate({//为了解决tab切换后，列表不会置顶问题
+						//   scrollTop: $('.index-box .hd-box .hd-nav').offset().top - 4 * baseSize + 5
+						// }, 300);
+						JinDouMall.pageIndex = 1
+						JinDouMall.clickCode = true  //已经点击tab标识
+						$(this).addClass('on').siblings().removeClass('on');
+						//JinDouMall.tabOrder = $(this).index()+1;//点击的是第几个tab的索引1-3
+						JinDouMall.tabOrder = $(this).attr('tabOrder');
+						JinDouMall.pageFlag = true;
+						JinDouMall.getGoods();//优化新接口
+					}
+				});
+			},
+			//成长乐园进入，送金豆
+			giveJinDou: function () {
+				$.ajax({
+					url: window.location.origin + "/gateway/golden/api/myGold",
+					type: "POST",
+					cache: false,
+					async: true,
+					contentType: "application/json;charset=utf-8",
+					dataType: "json",
+					headers: {
+						"Authorization": "Bearer " + JinDouMall.loginData.token + "",
+						"dzqd-version": JinDouMall.sessData.version,
+						"fcode": 'p201041201',
+						"methodCode": 'I00008'
+					},
+					statusCode: {
+						401: function () {//token失效判断，跳转登录
+							// window.location = window.location.origin + '/Unifine/Unifine.html?platformCode=P201042201&ticket='+JinDouMall.data.ticket+'&backUrl='+JinDouMall.pageUrl+'&isClient='+JinDouMall.isClient;
+						}
+					},
+					success: function (data) {
+						if (data.code == 0) {
+							//成功与否都不给提示
+							if (data.biz.isSuccess == '0') {//0-正常，1-失败
+							}
+						} else {
+							//window.location.href = window.location.origin + '/JinDouMall/JinDouMall_error.html';
+						}
+					}
+				});
+			},
+			//大屏转盘等比缩放：保证日常/月度转盘弹窗在宽屏下完整展示不截断
+			resizeTurnTable: function () {
+				var dialogs = ['.luck-sssq .dialog-content', '.luck-month .dialog-content'];
+				$.each(dialogs, function (i, sel) {
+					var $content = $(sel);
+					var $box = $content.closest('.dialog-box');
+					if (!$content.length || $box.length === 0) return;
+					//还原初始尺寸，避免在已缩放基础上重复缩放
+					$content.css('transform', '');
+					if (!$box.is(':visible')) return;
+					//记录设计稿基准尺寸（弹窗未缩放时的原始宽度）
+					var baseW = $content[0].offsetWidth;
+					if (!baseW) return;
+					var vw = document.documentElement.clientWidth;
+					var vh = window.innerHeight || document.documentElement.clientHeight;
+					//预留上下留白（标题、按钮等）
+					var maxH = vh * 0.92;
+					//关闭按钮（.tr-close）绝对定位在弹窗内容上方 top:-2rem 处，不计入 offsetHeight，
+					//大屏手机上若只按内容高度缩放，关闭按钮会顶出屏幕顶部被裁掉无法点击；
+					//故将其上方预留（2rem，随 rem 基准换算成 px）一并计入总高度后再计算缩放比
+					var remPx = parseFloat(document.documentElement.style.fontSize) || 20;
+					var closeReserve = 2 * remPx;
+					var totalH = ($content[0].offsetHeight || baseW) + closeReserve;
+					var scale = Math.min(1, vw / baseW, maxH / totalH);
+					//宽屏下保持内容比例的同时，控制最大展示宽度（避免单屏过宽内容拉长）
+					var maxW = vw * 0.96;
+					if (baseW > maxW) {
+						scale = Math.min(scale, maxW / baseW);
+					}
+					$content.css({
+						'transform': 'translate(-50%, -50%) scale(' + scale + ')',
+						'transform-origin': 'center center'
+					});
+				});
+			},
+			//监听转盘弹窗 display 变化，显示时自动执行等比缩放
+			observeTurnTable: function () {
+				//防重复注册（init 与登录成功回调都可能调用）
+				if (JinDouMall._turnTableObserved) return;
+				if (!window.MutationObserver) return;
+				var $sssq = $('.luck-sssq');
+				var $month = $('.luck-month');
+				if (!$sssq.length && !$month.length) return;
+				JinDouMall._turnTableObserved = true;
+				var run = function (delay) {
+					return setTimeout(function () {
+						JinDouMall.resizeTurnTable();
+					}, delay);
+				};
+				var check = function () {
+					//30ms 立即适配 + 350ms 二次重算（覆盖盘内图片/字体晚加载导致的高度变化）
+					run(30);
+					run(350);
+				};
+				var opts = { attributes: true, attributeFilter: ['style', 'class'] };
+				if ($sssq.length) new MutationObserver(check).observe($sssq[0], opts);
+				if ($month.length) new MutationObserver(check).observe($month[0], opts);
+			},
+			//活动规则
+			getRule: function () {
+				$.ajax({
+					url: window.location.origin + "/gateway/golden/api/queryRule",
+					type: "GET",
+					cache: false,
+					async: true,
+					contentType: "application/json;charset=utf-8",
+					dataType: "json",
+					headers: {
+						"Authorization": "Bearer " + JinDouMall.loginData.token + "",
+						"dzqd-version": JinDouMall.sessData.version,
+						"fcode": 'p201041201',
+						"methodCode": 'I00005'
+					},
+					statusCode: {
+						401: function () {//token失效判断，跳转登录
+							// window.location = window.location.origin + '/Unifine/Unifine.html?platformCode=P201042201&ticket='+JinDouMall.data.ticket+'&backUrl='+JinDouMall.pageUrl+'&isClient='+JinDouMall.isClient;
+						}
+					},
+					success: function (data) {
+						if (data.code == 0) {
+							$('.luck-rule').html(data.biz.rule);//规则
+						} else {
+							//window.location.href = window.location.origin + '/JinDouMall/JinDouMall_error.html';
+						}
+					}
+				});
+			},
+			//月度大转盘展示
+			queryMonthTurnTable: function () {
+				$.ajax({
+					url: window.location.origin + "/gateway/golden/api/queryMonthTurnTable?userType=" + JinDouMall.userType,
+					type: "GET",
+					cache: false,
+					async: true,
+					contentType: "application/json;charset=utf-8",
+					dataType: "json",
+					headers: {
+						"Authorization": "Bearer " + JinDouMall.loginData.token + "",
+						"dzqd-version": JinDouMall.sessData.version,
+						"fcode": 'p201041201',
+						"methodCode": 'I00015'
+					},
+					statusCode: {
+						401: function () {//token失效判断，跳转登录
+							// window.location = window.location.origin + '/Unifine/Unifine.html?platformCode=P201042201&ticket='+JinDouMall.data.ticket+'&backUrl='+JinDouMall.pageUrl+'&isClient='+JinDouMall.isClient;
+						}
+					},
+					success: function (data) {
+						if (data.code == '0') {
+							if (!$.isEmptyObject(data.biz.turntableList)) {
+								$('.zp_pb_month').html('');
+								let tList = data.biz.turntableList;
+								let tListHtml = '';
+								$.each(tList, function (i, item) {
+									var jpCode = parseInt(i) + 1;
+									tListHtml += '<div class="luck-jp-month jp-' + jpCode + '" jpCode="' + i + '" title="' + tList[i].title + '" winTitle="' + tList[i].winTitle + '" prizePic="' + tList[i].prizePic + '" iosJumpType="' + tList[i].iosJumpType + '" iosJumpLink="' + tList[i].iosJumpLink + '" id="' + tList[i].id + '" detailInfo="' + tList[i].detailInfo + '" butName1="' + tList[i].butName1 + '" anJumpType="' + tList[i].anJumpType + '" anJumpType="' + tList[i].anJumpType + '" aria-label="' + tList[i].title + '" tabindex="0" role="button"  onkeydown="if (event.keyCode == 13 || event.keyCode == 32) { this.click(); }"><img class="icon-login" src="' + tList[i].picture + '"></div>';
+								});
+								$('.zp_pb_month').append(tListHtml);
+								$('.luck-month').show();
+								//宽屏/折叠屏下弹框等比缩放兜底（观察器之外再直调一次，确保必达）
+								JinDouMall.resizeTurnTable();
+								chinatelecom.track('pageViewEvent',{
+									pit_page_id:"yychlfldbt",
+									pit_page_name:"月月抽好礼，福利兑不停",
+									track_id:"98603230"
+								});
+							}
+						}else if (JinDouMall.sessData.firstVisit === 'true') {//日常转盘
+							JinDouMall.bigTurnTable();//大转盘
+						} else {// 初始化抽奖次数和单次消耗
+							JinDouMall.initTurnTable()
+						}
+					}
+				});
+			},
+			// 日常大转盘
+			initTurnTable: function () {
+				$.ajax({
+					url: window.location.origin + "/gateway/golden/api/queryTurnTable?userType=" + JinDouMall.userType,
+					type: "GET",
+					cache: false,
+					async: true,
+					contentType: "application/json;charset=utf-8",
+					dataType: "json",
+					headers: {
+						"Authorization": "Bearer " + JinDouMall.loginData.token + "",
+						"dzqd-version": JinDouMall.sessData.version,
+						"fcode": 'p201041201',
+						"methodCode": 'I00006'
+					},
+					success: function (data) {
+						if (data.code == '0') {
+							if (data.biz.wzTurntable && data.biz.xiaoHaoCount) {
+								JinDouMall.consumeNum = data.biz.xiaoHaoCount;
+								JinDouMall.mallCode = data.biz.wzTurntable.code;
+								$.ajax({
+									url: window.location.origin + "/gateway/standQuery/detail/check?activityId=" + JinDouMall.mallCode,
+									type: "GET",
+									cache: false,
+									async: true,
+									contentType: "application/json;charset=utf-8",
+									dataType: "json",
+									headers: {
+										"Authorization": "Bearer " + JinDouMall.loginData.token + "",
+										"dzqd-version": JinDouMall.sessData.version,
+										"fcode": 'p201041201',
+										"methodCode": 'I01002'
+									},
+									success: function (data) {
+										if (data.code == '0') {
+											JinDouMall.cjNum = parseInt(data.biz.resultInfo.chanceCount);
+											// 抽奖图标和文案修改
+											if (JinDouMall.jdTotalNum >= JinDouMall.consumeNum) {//账户金豆>=20时
+												if (JinDouMall.cjNum > 0) {
+													$('.zpOrqd').html('幸运大转盘');
+												} else { //不展示金豆大转盘抽取图标
+													if (JinDouMall.dzpmycsUrl) {
+														$("#xydzp").attr("src", JinDouMall.dzpmycsUrl)
+													}
+													const endDom = $('#end_dom')
+													if(JinDouMall.monthChance >= 1){
+														endDom.attr('src', endDom[0].dataset.commonSrc)
+														$('.zpOrqd').html('幸运大转盘');
+													}else{
+														endDom.attr('src', JinDouMall.dzpmycsUrl)
+														$('.zpOrqd').html('天天签到');
+													}
+												}
+											} else {//账户金豆<20时
+												//不展示金豆大转盘抽取图标
+												$('#end_dom').attr('src', JinDouMall.dzpmycsUrl)
+												$('.zpOrqd').html('天天签到');
+											}
+										}
+									}
+								})
+							}
+						}
+					}
+				})
+			},
+			//大转盘展示
+			bigTurnTable: function () {
+				$.ajax({
+					url: window.location.origin + "/gateway/golden/api/queryTurnTable?userType=" + JinDouMall.userType,
+					type: "GET",
+					cache: false,
+					async: true,
+					contentType: "application/json;charset=utf-8",
+					dataType: "json",
+					headers: {
+						"Authorization": "Bearer " + JinDouMall.loginData.token + "",
+						"dzqd-version": JinDouMall.sessData.version,
+						"fcode": 'p201041201',
+						"methodCode": 'I00006'
+					},
+					statusCode: {
+						401: function () {//token失效判断，跳转登录
+							// window.location = window.location.origin + '/Unifine/Unifine.html?platformCode=P201042201&ticket='+JinDouMall.data.ticket+'&backUrl='+JinDouMall.pageUrl+'&isClient='+JinDouMall.isClient;
+						}
+					},
+					success: function (data) {
+						if (data.code == '0') {
+							//turntableList	是	Object	大转盘奖品父节点
+							if (!$.isEmptyObject(data.biz.turntableList)) {
+								$('.zp_pb').html('');
+								$('.luck-logPrice').html(data.biz.xiaoHaoCount);//打开大转盘中的每日消耗金豆数
+								JinDouMall.consumeNum = data.biz.xiaoHaoCount;//打开大转盘中的每日消耗金豆数
+								//$('.i-cj').show();
+								sessionStorage.setItem('data', JSON.stringify(JinDouMall.sessData));
+								var tList = data.biz.turntableList;
+								var tListHtml = '';
+								$.each(tList, function (i, item) {
+									var jpCode = parseInt(i) + 1;
+									tListHtml += '<div class="luck-jp jp-' + jpCode + '" jpCode="' + i + '" title="' + tList[i].title + '" winTitle="' + tList[i].winTitle + '" prizePic="' + tList[i].prizePic + '" iosJumpType="' + tList[i].iosJumpType + '" iosJumpLink="' + tList[i].iosJumpLink + '" id="' + tList[i].id + '" detailInfo="' + tList[i].detailInfo + '" butName1="' + tList[i].butName1 + '" anJumpType="' + tList[i].anJumpType + '" anJumpType="' + tList[i].anJumpType + '" aria-label="' + tList[i].title + '" tabindex="0" role="button"  onkeydown="if (event.keyCode == 13 || event.keyCode == 32) { this.click(); }"><img class="icon-login" src="' + tList[i].picture + '"></div>';
+								});
+								$('.zp_pb').append(tListHtml);
+								var wzPan = data.biz.wzTurntable;
+								JinDouMall.sessData.time = {};
+								JinDouMall.sessData.time.startTime = wzPan.startTime;
+								JinDouMall.sessData.time.endTime = wzPan.endTime;
+								sessionStorage.setItem('data', JSON.stringify(JinDouMall.sessData));
+								JinDouMall.mallCode = wzPan.code;//保存抽奖code
+								JinDouMall.checkMall('1');
+								$('.luck-price').html(wzPan.goldbeanNum + '金豆/次');//每次多少个金豆
+								if (JinDouMall.sessData.onlyOne == '1') {
+									$('.luck-sssq').hide();
+									JinDouMall.checkMallNum();//查看抽奖次数
+								} else {
+									JinDouMall.sessData.onlyOne = '1';
+								}
+							}
+						}
+					}
+				});
+			},
+			// 获取任务列表
+			getTaskList: function () {
+				$.ajax({
+					url: window.location.origin + "/gateway/golden/goldGoods/taskList",
+					type: "GET",
+					cache: false,
+					async: true,
+					contentType: "application/json;charset=utf-8",
+					dataType: "json",
+					headers: {
+						"Authorization": "Bearer " + JinDouMall.loginData.token + "",
+						"dzqd-version": JinDouMall.sessData.version,
+						"fcode": 'p201041201',
+						"methodCode": 'I00015'
+					},
+					statusCode: {
+						401: function () {//token失效判断，跳转登录
+							// window.location = window.location.origin + '/Unifine/Unifine.html?platformCode=P201042201&ticket='+JinDouMall.data.ticket+'&backUrl='+JinDouMall.pageUrl+'&isClient='+JinDouMall.isClient;
+						}
+					},
+					success: function (data) {
+						if (data.code == '0') {
+							// 获取任务详情
+							let undoItemHtml = ''
+							let doneItemHtml = ''
+							// 任务状态（taskState：0:待完成,1:待领取2:已领取、3:查询任务失败超时  页面展示未完成、4接口未返回任务状态，任务平台下线没有任务  页面不展示任务）
+							for (var i = 0; i < data.biz.taskList.length; i++) {
+								const item = data.biz.taskList[i]
+								const trackCfg = {
+									bd_scence_id: "",
+									pit_location: "2_" + (i + 1),
+									pit_name: item.title,
+									pit_page_id: "jdsc_sy",
+									pit_page_name: "金豆商城首页",
+									track_id: "48711452"
+								}
+								let localHtml = ''
+								localHtml += '<li'
+								localHtml += ' data-state="' + item.taskState + '"'
+								localHtml += ' data-track=\'' + JSON.stringify(trackCfg) + '\''
+								if (item.taskState < 2) {
+									localHtml += ' data-android-type="' + item.androidSkipType + '" data-android-url="' + item.androidSkipAddress + '"'
+									localHtml += ' data-ios-type="' + item.iosSkipType + '" data-ios-url="' + item.iosSkipAddress + '"'
+								}
+								localHtml += '>'
+								localHtml += '<img src="' +  item.iconUrl + '" alt="">'
+								localHtml += '<div>'
+								localHtml += '<p class="p1">' + item.title + '</p>'
+								if (item.taskState === '2') {
+									localHtml += '<p class="btn">已完成</p>'
+								} else {
+									localHtml += '<p class="p2">' + item.subTitle + '</p>'
+								}
+								localHtml += '</div>'
+								localHtml += '</li>'
+								if (item.taskState === '2') {
+									doneItemHtml += localHtml
+								} else {
+									undoItemHtml += localHtml
+								}
+							}
+							const itemHtml = undoItemHtml + doneItemHtml
+							$("#tasklist").html(itemHtml);
+							$('#tasklist,.zq-box').off('click').on('click', JinDouMall.goLinkEvent)
+						}
+					}
+				});
+			},
+			//数字文字分割
+			separateNumbersAndChinese:function (str) {
+				// 数字的正则表达式
+				const numberRegex = /\d+/g;
+				// 汉字的正则表达式
+				const chineseRegex = /[\u4e00-\u9fa5]+/g;
+
+				// 查找数字和汉字
+				const numbers = str.match(numberRegex);
+				const chinese = str.match(chineseRegex);
+
+				return { numbers, chinese };
+			},
+			//兑换好物 查询兑换好物 需要分页
+			getGoods: function () {
+				if (JinDouMall.pageFlag) {
+					$('.hd-box').css({'height':'auto'});//解决空白问题加了高，为了置顶，取消高
+					JinDouMall.pageFlag = false
+					let tabOrder = JinDouMall.tabOrder == 'null' ? '' : JinDouMall.tabOrder
+					$.ajax({
+						url: window.location.origin + "/gateway/golden/goldGoods/getGoodsList?userType=" + JinDouMall.userType + "&page=" + JinDouMall.pageIndex + "&order=" + JinDouMall.Order + "&tabOrder=" + tabOrder + "&shopId=" + JinDouMall.shopId,
+						type: "GET",
+						cache: false,
+						async: true,
+						contentType: "application/json;charset=utf-8",
+						dataType: "json",
+						headers: {
+							"Authorization": "Bearer " + JinDouMall.loginData.token + "",
+							"dzqd-version": JinDouMall.sessData.version,
+							"fcode": 'p201041201',
+							"methodCode": 'I00003'
+						},
+						timeout: 5000,
+						statusCode: {
+							401: function () {//token失效判断，跳转登录
+								// window.location = window.location.origin + '/Unifine/Unifine.html?platformCode=P201042201&ticket='+JinDouMall.data.ticket+'&backUrl='+JinDouMall.pageUrl+'&isClient='+JinDouMall.isClient;
+							}
+						},
+						error: function (xhr, type) {
+							if ($('.hd-list').is(":empty")) {
+								$('.hd-list').html('');
+							}
+							JinDouMall.getGoodsdDouDi(); //备用接口
+						},
+						success: function (data) {
+							if (data.code == '0') {
+								JinDouMall.getGoodsContent(data, true);
+							} else {
+								//接口错误
+								if ($('.hd-list').is(":empty")) {
+									$('.hd-list').html('');
+								}
+								JinDouMall.getGoodsdDouDi(); //备用接口
+							}
+							JinDouMall.pageFlag = true
+						}
+					});
+				} else { //http接口错误
+					if ($('.hd-list').is(":empty")) {
+						$('.hd-list').html('');
+					}
+				}
+			},
+			// 兑换好物备用接口
+			getGoodsdDouDi: function () {
+				$('.hd-box').css({'height':'auto'});//解决空白问题加了高，为了置顶，取消高
+				let tabOrder = JinDouMall.tabOrder == 'null' ? '' : JinDouMall.tabOrder
+				$.ajax({
+					url: window.location.origin + "/gateway/golden/goldGoods/getGoodsListDouDi?userType=" + JinDouMall.userType + "&order=" + JinDouMall.Order + "&tabOrder=" + tabOrder,
+					type: "GET",
+					cache: false,
+					async: true,
+					contentType: "application/json;charset=utf-8",
+					dataType: "json",
+					headers: {
+						"Authorization": "Bearer " + JinDouMall.loginData.token + "",
+						"dzqd-version": JinDouMall.sessData.version,
+						"fcode": 'p201041201',
+						"methodCode": 'I00003'
+					},
+					statusCode: {
+						401: function () {//token失效判断，跳转登录
+							// window.location = window.location.origin + '/Unifine/Unifine.html?platformCode=P201042201&ticket='+JinDouMall.data.ticket+'&backUrl='+JinDouMall.pageUrl+'&isClient='+JinDouMall.isClient;
+						}
+					},
+					success: function (data) {
+						if (data.code == '0') {
+							JinDouMall.clickCode = true;
+							JinDouMall.getGoodsContent(data, false);
+						}
+						JinDouMall.pageFlag = true
+					}
+				});
+			},
+			// 兑换好物内容
+			getGoodsContent: function (data, flag) {
+				if(tools.isNull(data.biz) || tools.isNull(data.biz.ExchangeGoodslist)){
+					if(flag){
+						JinDouMall.getGoodsdDouDi();
+					}
+					return;
+				}
+				//兑换好物父节点
+				//存储好物数据，滑到底部时需要判断
+				JinDouMall.sessData.ExchangeGoodslist = data.biz.ExchangeGoodslist;
+				sessionStorage.setItem('data', JSON.stringify(JinDouMall.sessData));//保存数据
+				if (!$.isEmptyObject(data.biz.ExchangeGoodslist)) {
+					$('.hd-list').show();
+					var gList = data.biz.ExchangeGoodslist;
+					$.merge(JinDouMall.goodsList, gList);//存到列表里，点击好物时用
+					var gListHtml = '';
+					if(JinDouMall.Order == '3'){//电信专属
+						gListHtml += '<li class="item" dxqdmd="huafei"><div class="img-box"><img src="https://www.189.cn/wapactivity/JinDouMall/img/dxqdmd.png" alt=""></div></li>';
+					}
+					if(gList.some(item => tools.isNull(item.id))){ //测试先用pic，生产用id
+						JinDouMall.getGoodsdDouDi(); //备用接口
+						return;
+					}
+					$.each(gList, function (i, item) {
+						gListHtml += '<li class="item" sceneId="' + gList[i].sceneId + '" amount="' + gList[i].amount + '" title="' + gList[i].title + '" bigorgood="good" chamaCode="' + i + '" chamaMark="no" chamaMarkOver="yes" contentThree="' + gList[i].contentThree + '" exchangeStatus="' + gList[i].exchangeStatus + '" id="' + gList[i].id + '" anJumpLink="' + gList[i].anJumpLink + '" anJumpType="' + gList[i].anJumpType + '" iosJumpLink="' + gList[i].iosJumpLink + '" iosJumpType="' + gList[i].iosJumpType + '" inventoryStatus="' + gList[i].inventoryStatus + '" showType="' + gList[i].showType + '" resultCode="' + gList[i].resultCode + '" tabindex="0" role="button"  onkeydown="if (event.keyCode == 13 || event.keyCode == 32) { this.click(); }">';
+						if(gList[i].resultCode == 413){//没有库存啦  只针对话费和视听会员 其他不会有413
+							gListHtml += '<div class="img-box"><img style="position: absolute;" src="https://www.189.cn/wapactivity/JinDouMall/img/nullMask.png" alt=""><img style="position: static;" src="' + gList[i].pic + '" alt=""></div>'
+						} else {
+							gListHtml += '<div class="img-box"><img src="' + gList[i].pic + '" alt=""></div>'
+						}
+						let amountNumbers = JinDouMall.separateNumbersAndChinese(gList[i].amount).numbers?JinDouMall.separateNumbersAndChinese(gList[i].amount).numbers[0]:'' //金豆数量
+						let amountChinese = JinDouMall.separateNumbersAndChinese(gList[i].amount).chinese?JinDouMall.separateNumbersAndChinese(gList[i].amount).chinese[0]:'' //金豆文字
+						gListHtml += '<div class="remark">\
+								                      <p class="top">' + gList[i].title + '</p>\
+								                      <div class="control"><div>' + gList[i].slogans + '</div></div>\
+								                      <div class="desc">\
+								                          <p class="money">\
+								                          <span style="font-size: 0.9rem;">' + amountNumbers + '</span>' +
+								'<span style="font-size: 0.6rem;font-weight: normal;margin-left: 0.1rem;">' + amountChinese + '</span></p>\
+								                          <p class="date">' + gList[i].numbers + '</p>\
+								                      </div>\
+								                    </div></div></li>'
+					});
+					if (!flag) { // 备用接口只展示20条，不再调取接口
+						JinDouMall.pageFlag = false
+						$('.more-desc').show();
+						$('.more-desc').html("已经到底啦");
+						JinDouMall.pageIndex = 1
+						$('.more-desc').removeClass("more-desc2");
+					}
+
+					//判断是否是分页
+					if (JinDouMall.clickCode != null) { //不是分页 清空赋值页面
+						$('.hd-list').html('');
+						$('.hd-list').html(gListHtml);
+					} else { //是分页 追加页面
+						$('.hd-list').append(gListHtml);
+					}
+					//pullDown=1，下拉至好物，goodsTab代表要跳转到哪个tab，
+					if(JinDouMall.data.pullDown == '1' && !tools.isNull(JinDouMall.data.goodsTab) && JinDouMall.pullDownFlag == true){
+						let baseSize = 20 * document.documentElement.clientWidth / 375;
+						$("html,body").animate({
+							scrollTop: 5 // $('.index-box .hd-box .hd-nav').offset().top - 4 * baseSize + 5
+						}, 300);
+						JinDouMall.pullDownFlag = false
+					}
+					// //奖品逻辑
+					// for (var i = 0; i < $('.item').size(); i++) {
+					// 	if ($('.item:eq(' + i + ')').attr('inventoryStatus') == '3') {//月没库存，要隐藏
+					// 		$('.item:eq(' + i + ')').hide();
+					// 	}
+					// }
+					$('.more-desc').show(); // 好物最下面的提示语
+					//判断返回的权益是否超过20条，超过20条展示"下滑翻页查看更多好物哦"
+					if (data.biz.ExchangeGoodslist.length >= 20) {
+						$('.more-desc').html("下滑翻页查看更多好物哦");
+						if ($.isEmptyObject(data.biz.ExchangeGoodslist)) {
+							JinDouMall.pageIndex = 1
+						}
+					} else {
+						JinDouMall.pageIndex = 1
+						$('.more-desc').html("已经到底啦");
+					}
+					//解决好物不够，不吸顶的问题
+					if (JinDouMall.pageIndex == 1 && data.biz.ExchangeGoodslist.length < 3) {
+						$('.more-desc').css({ 'height': '20rem' })
+					} else if (JinDouMall.pageIndex == 1 && data.biz.ExchangeGoodslist.length < 5) {
+						$('.more-desc').css({ 'height': '5rem' })
+					} else {
+						$('.more-desc').css({ 'height': '1rem' })
+					}
+					setTimeout(function () {
+						JinDouMall.waterFall();
+					}, 100);
+					//点击好物
+					$('.hd-list .item').off('click').on('click', function () {
+						chinatelecom.track('hitEvent', {
+							master_map_title: JinDouMall.levelOneTitle,
+							original_price: $(this).attr('amount'),
+							page_flag: JinDouMall.jdTotalNum,
+							bd_scence_id: $(this).attr('sceneId'),
+							pit_location: "位置6_" + (parseInt($(this).index()) + 1),
+							pit_name: $(this).attr('title'),
+							pit_page_id: "jdsc_sy",
+							pit_page_name: "金豆商城首页",
+							track_id: "47040342"
+						});
+						//判断是否是电信专属分类下的抢兑名单入口
+						// if($(this).attr('dxqdmd') == 'huafei'){
+						// 	const url = window.location.origin + '/JinDouMall/JinDouMall_exchangeNotice.html-back?ticket=$ticket$';
+						// 	if (JinDouMall.clientType == '1') {//安卓
+						// 		CtclientJS.goLink('5', url, '');
+						// 	} else if (JinDouMall.clientType == '2') {//ios
+						// 		goLink('5', url, '');
+						// 	} else {
+						// 		JinDouMall.wapTicketJump(url);
+						// 	}
+						// 	return;
+						// }
+
+						JinDouMall.sessData.gList = {};
+						JinDouMall.sessData.gList.bigorgood = $(this).attr('bigorgood');
+						// JinDouMall.sessData.gList.inventoryStatus = $(this).attr('inventoryStatus');
+						// JinDouMall.sessData.gList.exchangeStatus = $(this).attr('exchangeStatus');
+						JinDouMall.sessData.gList.id = $(this).attr('id');
+						JinDouMall.sessData.gList.contentThree = $(this).attr('contentThree');
+						sessionStorage.setItem('data', JSON.stringify(JinDouMall.sessData));
+
+						//没有库存啦 电信专属分类、视听会员才有
+						if($(this).attr('resultCode') == 413){
+							$('.toast').show();
+							if(JinDouMall.Order == '3'){ // 话费
+								$('.toast').html('商品太紧俏，今日已被抢光~');
+							}else { // 视听会员或者其他tab 无库存
+								$('.toast').html('商品太紧俏，已被抢光~');
+							}
+							setTimeout(() => $('.toast').fadeOut(), 2000);
+							return;
+						}
+
+						// 电信专属下 还有别的tab下的话费 需要在这里判断时间
+						if(JinDouMall.Order == '3' || $(this).attr('showType') == '1'){
+							JinDouMall.queryRedis($(this),'1');//需要判断时间
+							return;
+						}
+
+						//其余好物走这个流程
+						JinDouMall.queryRedis($(this));
+					});
+				} else { //好物列表为空
+					if ($('.hd-list').is(":empty")) {
+						$('.hd-list').html('');
+					}
+					$('.more-desc').show();
+					$('.more-desc').html("已经到底啦");
+					JinDouMall.pageIndex = 1
+					$('.more-desc').removeClass("more-desc2");
+				}
+			},
+			//时间校验
+			checkTime: function (currentTime) {
+				var myDate = new Date();
+				var year = myDate.getFullYear();        //获取当前年
+				var month = myDate.getMonth() + 1;   //获取当前月
+				var date = myDate.getDate();            //获取当前日
+				var thisTime = year + '-' + month + '-' + date + ' ' + currentTime;
+				var al = new Date(thisTime.replace(/-/g, '/')); //当前时间
+				var theTime = JinDouMall.sessData.gList.contentThree || '10:00:00';
+				var t = year + '-' + month + '-' + date + ' ' + theTime;
+				var bl = new Date(t.replace(/-/g, '/'));// 好物开始时间
+				return al > bl;
+			},
+			waterFall: function () {
+				// 1- 确定图片的宽度 - 滚动条宽度
+				var AllH = 0,
+						AllH1 = 0;
+				var MarginH = parseInt(20 * document.documentElement.clientWidth / 360 * 0.6) //偏移量
+				var MarginW = parseInt(20 * document.documentElement.clientWidth / 360 * 0.6) //偏移量
+				var columns = 2; //2列
+				var itemWidth = $(".hd-list .item").width();
+				var arr = [];
+				var ItLength = $(".hd-list .item").length;
+
+				$(".hd-list .item").each(function (i) {
+					var width = $(".hd-list .item").width();
+					var height = $(this).find(".img-box>img").height()
+					if($(this).hasClass('item-swiper')) {
+						height = $(this).find("img").height();
+					}
+					// 有文案
+					var Rheight = $(this).find('.remark').height() ? $(this).find('.remark').height() : 0;
+					var bi = itemWidth / width; //获取缩小的比值
+					var boxheight = parseInt(height * bi) + Rheight; //图片的高度*比值 = item的高度
+					if (i < columns) {
+						// 2- 确定第一行
+						$(this).css({
+							'top': 0,
+							'left': i === 0 ? (itemWidth) * i : (itemWidth) * i + MarginW,
+						});
+						arr.push(boxheight);
+						if (i === 0) {
+							AllH += $(this).height() + MarginH
+						}
+						if (i === 1) {
+							AllH1 += $(this).height() + MarginH
+						}
+					} else {
+						// 其他行
+						// 3- 找到数组中最小高度  和 它的索引
+						var minHeight = arr[0];
+						var index = 0;
+
+						for (var j = 0; j < arr.length; j++) {
+							if (minHeight > arr[j]) {
+								minHeight = arr[j];
+								index = j;
+							}
+						}
+						$(this).css({
+							'top': arr[index] + MarginH,
+							'left': $(".hd-list .item").eq(index).css("left"),
+						});
+						if ($(".hd-list .item").eq(index).css("left") === '0px') {
+							AllH += $(this).height() + MarginH
+						}
+						if ($(".hd-list .item").eq(index).css("left") === $(".hd-list .item").eq(1).css("left")) {
+							AllH1 += $(this).height() + MarginH
+						}
+
+						// 5- 修改最小列的高度
+						// 最小列的高度 = 当前自己的高度 + 拼接过来的高度
+						arr[index] = arr[index] + boxheight + MarginH;
+					}
+				});
+				AllH = AllH > AllH1 ? AllH : AllH1;
+				$('.hd-list').css('height', AllH)
+			},
+			//跳转详情页前的逻辑
+			checkTan: function (threeToast) {
+				let goodsDetail = {}
+				if (JinDouMall.sessData.gList.bigorgood == 'good') { //如果是好物的 去好物的列表里找对应的信息
+					for (let i = 0; i < JinDouMall.goodsList.length; i++) {
+						if (JinDouMall.sessData.gList.id == JinDouMall.goodsList[i].id) {
+							goodsDetail = JinDouMall.goodsList[i] //获取到弹框信息
+							JinDouMall.haowuJump(threeToast,goodsDetail);
+						}
+					}
+				}
+				if (JinDouMall.sessData.gList.bigorgood == 'recom') { //如果是推荐好物的 去推荐好物的列表里找对应的信息
+					for (let i = 0; i < JinDouMall.recomList.length; i++) {
+						if (JinDouMall.sessData.gList.id == JinDouMall.recomList[i].activityId) {
+							goodsDetail = JinDouMall.recomList[i] //获取到弹框信息
+							JinDouMall.subaoJump(threeToast,goodsDetail);
+						}
+					}
+				}
+			},
+			//好物跳转
+			haowuJump: function (threeToast,goodsDetail){
+				let skip = ''
+				//58就取出来，不是58直接跳转
+				if (JinDouMall.clientType == '1') {//安卓
+					if (goodsDetail.androidSkipType == '58') {//58才需要弹框
+						skip = goodsDetail.androidSkipAddress //获取到弹框信息
+					} else {//不是58 获取类型链接跳转
+						CtclientJS.goLink(goodsDetail.androidSkipType, goodsDetail.androidSkipAddress, '');
+					}
+				} else if (JinDouMall.clientType == '2') {//ios
+					if (goodsDetail.iosSkipType == '58') {//58才需要弹框
+						skip = goodsDetail.iosSkipAddress //获取到弹框信息
+					} else {//不是58 获取类型链接跳转
+						goLink(goodsDetail.iosSkipType, goodsDetail.iosSkipAddress, '');
+					}
+				} else {//wap取安卓的
+					if (goodsDetail.androidSkipType == '58') {//58才需要弹框
+						skip = goodsDetail.androidSkipAddress //获取到弹框信息
+					} else {//不是58 获取类型链接跳转
+						JinDouMall.wapTicketJump(goodsDetail.androidSkipAddress);
+					}
+				}
+				if (!tools.isNull(skip)) {//skip里有信息
+					skip = JSON.parse(skip)
+					if (threeToast == 1) {//需要弹框提示
+						$('.luck-xytk .title').html(skip.title) //弹框标题
+						let xyTitle = skip.menuLinkInfoBeans[0].title //协议名称
+						let desc = skip.desc.replace('<@超链接>', '<a class="xyTitle">' + xyTitle + '</a>');//替换内容中的协议名称
+						$('.luck-xytk .desc').html(desc) //协议内容
+						$('.luck-xytk .cancel').html(skip.leftName) //左侧按钮 拒绝
+						$('.luck-xytk .sure').html(skip.rightName) //协议内容 右侧按钮 同意并继续
+						$('.luck-xytk').show(); //协议弹框展示
+						//点击协议跳转
+						$('.xyTitle').off('click').on('click', function () {
+							if (JinDouMall.clientType == '1') {//安卓
+								CtclientJS.goLink(skip.menuLinkInfoBeans[0].linkType, skip.menuLinkInfoBeans[0].link, '');
+							} else if (JinDouMall.clientType == '2') {//ios
+								goLink(skip.menuLinkInfoBeans[0].linkType, skip.menuLinkInfoBeans[0].link, '');
+							}else{
+								JinDouMall.wapTicketJump(skip.menuLinkInfoBeans[0].link);
+							}
+						})
+						//点击左侧拒绝按钮
+						$('.luck-xytk .cancel').off('click').on('click', function () {
+							$('.luck-xytk').hide(); //协议弹框隐藏
+						})
+						//点击右侧同意按钮
+						$('.luck-xytk .sure').off('click').on('click', function () {
+							$('.luck-xytk').hide(); //协议弹框隐藏
+							JinDouMall.tanRecord(goodsDetail.id, skip.rightLinkType, skip.rightLink)
+						})
+					} else{//不需要弹框
+						if (JinDouMall.clientType == '1') {//安卓
+							CtclientJS.goLink(skip.rightLinkType, skip.rightLink, '');
+						} else if (JinDouMall.clientType == '2') {//ios
+							goLink(skip.rightLinkType, skip.rightLink, '');
+						} else {
+							JinDouMall.wapTicketJump(skip.rightLink);
+						}
+					}
+				}
+			},
+			//速报跳转
+			subaoJump: function (threeToast,goodsDetail){
+				let skip = {}
+				if (JinDouMall.clientType == '1') {//安卓
+					if (goodsDetail.androidlinkType == '58') {//58才需要弹框
+						skip = goodsDetail.androidlink //获取到弹框信息
+					} else {//不是58 获取类型链接跳转
+						CtclientJS.goLink(goodsDetail.androidlinkType, goodsDetail.androidlink, '');
+					}
+				} else if (JinDouMall.clientType == '2') {//ios
+					if (goodsDetail.ioslinkType == '58') {//58才需要弹框
+						skip = goodsDetail.ioslink //获取到弹框信息
+					} else {//不是58 获取类型链接跳转
+						goLink(goodsDetail.ioslinkType, goodsDetail.ioslink, '');
+					}
+				} else {
+					if (goodsDetail.androidlinkType == '58') {//58才需要弹框
+						skip = goodsDetail.androidlink //获取到弹框信息
+					} else {//不是58 获取类型链接跳转
+						JinDouMall.wapTicketJump(goodsDetail.androidlink);
+					}
+				}
+				if (!tools.isNull(skip)) {//skip里有信息
+					skip = JSON.parse(skip)
+					if (threeToast == 1) {//需要弹框提示
+						$('.luck-xytk .title').html(skip.title) //弹框标题
+						let xyTitle = skip.menuLinkInfoBeans[0].title //协议名称
+						let desc = skip.desc.replace('<@超链接>', '<a class="xyTitle">' + xyTitle + '</a>');//替换内容中的协议名称
+						$('.luck-xytk .desc').html(desc) //协议内容
+						$('.luck-xytk .cancel').html(skip.leftName) //左侧按钮 拒绝
+						$('.luck-xytk .sure').html(skip.rightName) //协议内容 右侧按钮 同意并继续
+						$('.luck-xytk').show(); //协议弹框展示
+						//点击协议跳转
+						$('.xyTitle').off('click').on('click', function () {
+							if (JinDouMall.clientType == '1') {//安卓
+								CtclientJS.goLink(skip.menuLinkInfoBeans[0].linkType, skip.menuLinkInfoBeans[0].link, '');
+							} else if (JinDouMall.clientType == '2') {//ios
+								goLink(skip.menuLinkInfoBeans[0].linkType, skip.menuLinkInfoBeans[0].link, '');
+							}else{
+								JinDouMall.wapTicketJump(skip.menuLinkInfoBeans[0].link);
+							}
+						})
+						//点击左侧拒绝按钮
+						$('.luck-xytk .cancel').off('click').on('click', function () {
+							$('.luck-xytk').hide(); //协议弹框隐藏
+						})
+						//点击右侧同意按钮
+						$('.luck-xytk .sure').off('click').on('click', function () {
+							$('.luck-xytk').hide(); //协议弹框隐藏
+							JinDouMall.tanRecord(goodsDetail.id, skip.rightLinkType, skip.rightLink)
+						})
+					} else{//不需要弹框
+						if (JinDouMall.clientType == '1') {//安卓
+							CtclientJS.goLink(skip.rightLinkType, skip.rightLink, '');
+						} else if (JinDouMall.clientType == '2') {//ios
+							goLink(skip.rightLinkType, skip.rightLink, '');
+						} else {
+							JinDouMall.wapTicketJump(skip.rightLink);
+						}
+					}
+				}
+			},
+			//跳转前记录
+			tanRecord: function (activityId, rightLinkType, rightLink) {
+				$.ajax({
+					url: window.location.origin + "/gateway/standQuery/detailNew/saveThreeToast?activityId=" + activityId,
+					type: "GET",
+					cache: false,
+					async: true,
+					contentType: "application/json;charset=utf-8",
+					dataType: "json",
+					headers: {
+						"Authorization": "Bearer " + JinDouMall.loginData.token + "",
+						"dzqd-version": JinDouMall.sessData.version,
+						"fcode": 'p201041201',
+						"methodCode": 'I01009'
+					},
+					statusCode: {
+						401: function () {//token失效判断，跳转登录
+							// window.location = window.location.origin + '/Unifine/Unifine.html?platformCode=P201042201&ticket='+JinDouMall.data.ticket+'&backUrl='+JinDouMall.pageUrl+'&isClient='+JinDouMall.isClient;
+						}
+					},
+					success: function (data) {
+						if (data) {
+							if (data.code == '0') {
+								if (JinDouMall.clientType == '1') {//安卓
+									CtclientJS.goLink(rightLinkType, rightLink, '');
+								} else if (JinDouMall.clientType == '2') {//ios
+									goLink(rightLinkType, rightLink, '');
+								}else{
+									JinDouMall.wapTicketJump(rightLink);
+								}
+							}else{
+								$('.toast').show();
+								$('.toast').html('啊哦~网络走丢啦，请重试哦~');
+								setTimeout(() => $('.toast').fadeOut(), 2000);
+							}
+						}
+					}
+				})
+			},
+			//wap链接跳转
+			wapTicketJump: function (link, linkType = '5') {
+				if(!tools.isNull(link)){
+					link = decodeURIComponent(link)
+					if (link.indexOf('$ticket$') >= 0) {
+						if (JinDouMall.clientType == '1') {//安卓
+							CtclientJS.goLink(linkType, link, '');
+						} else if (JinDouMall.clientType == '2') {//ios
+							goLink(linkType, link, '');
+						} else {
+							var param = {
+								targeturl: link
+							}
+							$.ajax({
+								url: window.location.origin + "/gateway/golden/api/getTicket",
+								type: "POST",
+								cache: false,
+								async: true,
+								data: JSON.stringify(param),
+								contentType: "application/json;charset=utf-8",
+								dataType: "json",
+								headers: {
+									"Authorization": "Bearer " + JinDouMall.loginData.token + "",
+									"dzqd-version": JinDouMall.sessData.version,
+									"fcode": 'p201041201',
+									"methodCode": 'I00014'
+								},
+								statusCode: {
+									401: function () {//token失效判断，跳转登录
+										// window.location = window.location.origin + '/Unifine/Unifine.html?platformCode=P201042201&ticket='+JinDouMall.data.ticket+'&backUrl='+JinDouMall.pageUrl+'&isClient='+JinDouMall.isClient;
+									}
+								},
+								success: function (data) {
+									if (data.code == '0') {
+										link = link.replace('$ticket$', data.biz);
+										window.location.href = link;
+									}
+								}
+							});
+						}
+					} else {
+						window.location.href = link;
+					}
+				}
+			},
+			//月度转转盘
+			rotateFnMonth: function (awards, angles) {
+				JinDouMall.bRotateMonth = !JinDouMall.bRotateMonth;
+				$('#rotate_month').stopRotate();
+				$('#rotate_month').rotate({
+					angle: 0,
+					animateTo: angles + 1800,
+					duration: 3000,
+					callback: function () {
+						//调一次信息接口，更新提示框
+						JinDouMall.tobAjax();
+						//更新金豆数
+						$('.luck-cfs').html(JinDouMall.mallInfoMonth.amountTotal);//金豆总数
+						JinDouMall.jdTotalNum = JinDouMall.mallInfoMonth.amountTotal;//金豆总数
+						if (JinDouMall.mallInfoMonth.resultCode == '0') {//中奖
+							if (JinDouMall.mallInfoMonth.resultInfo.type == '9') {//谢谢参与
+								//这里应该不会出现
+							} else {//中奖
+								$('.luck-month').hide();
+								$('.luck-zjtk-month').show();
+								$('.zj-img-month').attr('src', JinDouMall.mallInfoMonth.resultInfo.prizePic);
+								$('.luck-malltit-month').html(JinDouMall.mallInfoMonth.resultInfo.winTitle);//title
+							}
+						}
+						JinDouMall.bRotateMonth = !JinDouMall.bRotateMonth;
+						JinDouMall.flag = true;
+					}
+				});
+			},
+			//转转盘
+			rotateFn: function (awards, angles) {
+				JinDouMall.bRotate = !JinDouMall.bRotate;
+				$('#rotate').stopRotate();
+				$('#rotate').rotate({
+					angle: 0,
+					animateTo: angles + 1800,
+					duration: 3000,
+					callback: function () {
+						//$('.luck-sssq').hide();
+						//大转盘停止后，不隐藏转盘
+						$('.zp-btn').hide();
+						$('.zp-btn-box').show();
+						JinDouMall.checkMall('3');
+						//抽完奖校验
+						$('.luck-cfs').html(JinDouMall.mallInfo.amountTotal);//金豆总数
+						JinDouMall.jdTotalNum = JinDouMall.mallInfo.amountTotal;//金豆总数
+						//调一次信息接口，更新提示框
+						JinDouMall.tobAjax();
+						//暂时不归位，还要给用户看的，等下次抽奖时候再归位
+						//$('.pan').css({ 'transform': 'rotate(0deg)' });
+						if (JinDouMall.mallInfo.resultCode == '0') {//中奖
+							if (JinDouMall.mallInfo.resultInfo.type == '9') {//谢谢参与
+								$('.luck-wzjtk').show();
+								if (parseInt(JinDouMall.jdTotalNum) >= parseInt(JinDouMall.consumeNum)) {//够
+									$('.luck-luckTitle').html('谢谢参与');
+									$('.luck-txt').html('换个姿势继续抽~');
+									$('.luck-oneMoreTime').html('再抽一次');
+									JinDouMall.oneMoreTime = 'yes';
+								} else {
+									$('.luck-luckTitle').html('很遗憾，未中奖');
+									$('.luck-txt').html('逛逛金豆商城');
+									$('.luck-oneMoreTime').html('逛逛金豆商城');
+									JinDouMall.oneMoreTime = 'no';
+								}
+							} else {
+								$('.luck-zjtk').show();
+								//$('.luck-jxcj').html(JinDouMall.mallInfo.resultInfo.butName1);//查看奖品按钮
+								$('.luck-malltit').html(JinDouMall.mallInfo.resultInfo.winTitle);//title
+								$('.zj-img').attr('src', JinDouMall.mallInfo.resultInfo.prizePic);
+								$('.lick-jpwa').html(JinDouMall.mallInfo.resultInfo.winSubTitle);
+								//读取文案
+								$('.zj-title').attr('aria-label', JinDouMall.mallInfo.resultInfo.winTitle);
+								$('.zj-img').attr('aria-label', JinDouMall.mallInfo.resultInfo.winTitle);
+								$('.lick-jpwa').attr('aria-label', JinDouMall.mallInfo.resultInfo.winSubTitle);
+							}
+						}
+						JinDouMall.bRotate = !JinDouMall.bRotate;
+						JinDouMall.flag = true;
+					}
+				});
+			},
+			//查询状态接口 兑换前先查询这个 兑换后查这个决定按钮状态
+			queryRedis: function (_this,time) {
+				$.ajax({
+					url: window.location.origin + "/gateway/standQuery/detailNew/queryRedis?activityId=" + _this.attr('id'),
+					type: "GET",
+					cache: false,
+					async: true,
+					contentType: "application/json;charset=utf-8",
+					dataType: "json",
+					headers: {
+						"Authorization": "Bearer " + JinDouMall.loginData.token + "",
+						"dzqd-version": JinDouMall.sessData.version,
+						"fcode": 'p201041201',
+						"methodCode": 'I01008'
+					},
+					statusCode: {
+						401: function () {//token失效判断，跳转登录
+
+						}
+					},
+					success: function (data) {
+						if (data.code == 0) {
+							if (time == 1){//是话费，需要判断时间
+								if(JinDouMall.checkTime(data.biz.currentTime)){ //时间内
+									JinDouMall.checkTan(data.biz.threeToast);//详情页前协议弹框
+								}else{
+									$('.toast').show();
+									$('.toast').html('未到兑换时间，请耐心等待哟~');
+									setTimeout(() => $('.toast').fadeOut(), 2000);
+								}
+							}else{
+								JinDouMall.checkTan(data.biz.threeToast);//详情页前协议弹框
+							}
+						} else {
+							$('.toast').show();
+							$('.toast').html('啊哦~网络走丢啦，请重试哦~');
+							setTimeout(() => $('.toast').fadeOut(), 2000);
+							return false;
+						}
+					}
+				});
+			},
+			//获取抽奖次数
+			checkMallNum: function () {
+				$.ajax({
+					url: window.location.origin + "/gateway/standQuery/detail/check?activityId=" + JinDouMall.mallCode,
+					type: "GET",
+					cache: false,
+					async: true,
+					contentType: "application/json;charset=utf-8",
+					dataType: "json",
+					headers: {
+						"Authorization": "Bearer " + JinDouMall.loginData.token + "",
+						"dzqd-version": JinDouMall.sessData.version,
+						"fcode": 'p201041201',
+						"methodCode": 'I01002'
+					},
+					statusCode: {
+						401: function () {//token失效判断，跳转登录
+							// window.location = window.location.origin + '/Unifine/Unifine.html?platformCode=P201042201&ticket='+JinDouMall.data.ticket+'&backUrl='+JinDouMall.pageUrl+'&isClient='+JinDouMall.isClient;
+						}
+					},
+					success: function (data) {
+						if (data.code == '0') {
+							JinDouMall.cjNum = parseInt(data.biz.resultInfo.chanceCount);
+							const endDom = $('#end_dom')
+							if(JinDouMall.cjNum >= 1 && JinDouMall.jdTotalNum >= 20){
+								// $('.i-cj').show();
+								endDom.attr('src', endDom[0].dataset.commonSrc)
+								$('.zpOrqd').html('幸运大转盘');
+							}else{
+								// $('.i-cj').hide();
+								endDom.attr('src', JinDouMall.dzpmycsUrl)
+								$('.zpOrqd').html('天天签到');
+							}
+						}
+					}
+				});
+			},
+			//抽奖校验
+			checkMall: function (come) {
+				$.ajax({
+					url: window.location.origin + "/gateway/standQuery/detail/check?activityId=" + JinDouMall.mallCode,
+					type: "GET",
+					cache: false,
+					async: true,
+					contentType: "application/json;charset=utf-8",
+					dataType: "json",
+					headers: {
+						"Authorization": "Bearer " + JinDouMall.loginData.token + "",
+						"dzqd-version": JinDouMall.sessData.version,
+						"fcode": 'p201041201',
+						"methodCode": 'I01002'
+					},
+					statusCode: {
+						401: function () {//token失效判断，跳转登录
+							// window.location = window.location.origin + '/Unifine/Unifine.html?platformCode=P201042201&ticket='+JinDouMall.data.ticket+'&backUrl='+JinDouMall.pageUrl+'&isClient='+JinDouMall.isClient;
+						}
+					},
+					success: function (data) {
+						if (data.code == '0') {
+							if (data.biz.resultInfo.activitieEffective) {//活动有效
+								JinDouMall.userMaxType = data.biz.resultInfo.userMaxType;
+								if (come == '2') {//要抽奖
+									if (data.biz.resultInfo.timeStatus == '0' || data.biz.resultInfo.timeStatus == '3') {//0内 1没开始 2已结束
+										if (data.biz.resultInfo.chanceCount >= 1) {//抽奖次数大于1
+											$('.luck-jrkcj').html(data.biz.resultInfo.chanceCount);
+											JinDouMall.cjNum = parseInt(data.biz.resultInfo.chanceCount);
+											$('.luck-sssq').show();
+										//宽屏/折叠屏下弹框等比缩放兜底（观察器之外再直调一次，确保必达）
+										JinDouMall.resizeTurnTable();
+											if (JinDouMall.flag) {
+												JinDouMall.mall();
+											}
+										} else {
+											if (data.biz.resultInfo.userMaxType == 0) {//0：无上限；1：总上限；2：日上限；3：月上线
+
+											} else if (data.biz.resultInfo.userMaxType == 1) {
+
+											} else if (data.biz.resultInfo.userMaxType == 2) {
+												$('.luck-jrcjjhyyw').show();
+											} else if (data.biz.resultInfo.userMaxType == 3) {
+												$('.luck-bycjjhyyw').show();
+											}
+										}
+									}
+								} else if (come == '1') {//come是1 展示大转盘
+									$('.luck-jrkcj').html(data.biz.resultInfo.chanceCount);
+									JinDouMall.cjNum = parseInt(data.biz.resultInfo.chanceCount);
+									JinDouMall.zpShowOrHide();//大转盘是否展示
+								} else { // come=3,抽完奖校验，重新获取抽奖次数
+									$('.luck-jrkcj').html(data.biz.resultInfo.chanceCount);
+									JinDouMall.cjNum = parseInt(data.biz.resultInfo.chanceCount);
+									if (JinDouMall.cjNum >= 1) {
+										$('.luck-jxcj').html('继续抽奖');
+									} else {
+										const endDom = $('#end_dom')
+										if(JinDouMall.monthChance >= 1){
+											// $('.i-cj').show();//大转盘tab隐藏
+											endDom.attr('src', endDom[0].dataset.commonSrc)
+											$('.zpOrqd').html('幸运大转盘');
+										}else{
+											// $('.i-cj').hide();//大转盘tab隐藏
+											endDom.attr('src', JinDouMall.dzpmycsUrl)
+											$('.zpOrqd').html('天天签到');
+										}
+										$('.luck-jxcj').html('兑换更多');
+									}
+								}
+							} else {//活动无效
+								//window.location.href = window.location.origin + '/JinDouMall/JinDouMall_error.html';
+								const endDom = $('#end_dom')
+								if(JinDouMall.monthChance >= 1){
+									// $('.i-cj').show();//大转盘tab隐藏
+									endDom.attr('src', endDom[0].dataset.commonSrc)
+									$('.zpOrqd').html('幸运大转盘');
+								}else{
+									// $('.i-cj').hide();//大转盘tab隐藏
+									endDom.attr('src', JinDouMall.dzpmycsUrl)
+									$('.zpOrqd').html('天天签到');
+								}
+							}
+						}
+					}
+				});
+			},
+			//月度抽奖-转盘抽奖
+			mallMonth: function () {
+				JinDouMall.flag = false;
+				var param = {
+					"type": '1',
+					"activityId": ''
+				}
+				$.ajax({
+					url: window.location.origin + "/gateway/golden/api/lottery",
+					type: "POST",
+					cache: false,
+					async: true,
+					contentType: "application/json;charset=utf-8",
+					dataType: "json",
+					data: JSON.stringify(param),
+					headers: {
+						"Authorization": "Bearer " + JinDouMall.loginData.token + "",
+						"dzqd-version": JinDouMall.sessData.version,
+						"fcode": 'p201041201',
+						"methodCode": 'I00012'
+					},
+					statusCode: {
+						401: function () {//token失效判断，跳转登录
+							// window.location = window.location.origin + '/Unifine/Unifine.html?platformCode=P201042201&ticket='+JinDouMall.data.ticket+'&backUrl='+JinDouMall.pageUrl+'&isClient='+JinDouMall.isClient;
+						}
+					},
+					success: function (data) {
+						if (data) {
+							if (data.code == '0') {
+								JinDouMall.mallInfoMonth = data.biz;
+								if (JinDouMall.bRotateMonth) return;
+								//resultCode=0中奖了
+								if (data.biz.resultCode == '0') {
+									let itemMonth;
+									JinDouMall.zjPrizeTypeMonth = data.biz.resultInfo.type;//中奖类型
+									for (var i = 0; i < $('.luck-jp-month').size(); i++) {
+										if ($('.luck-jp-month:eq(' + i + ')').attr('id') == data.biz.resultInfo.id) {//一样 中奖
+											itemMonth = parseInt($('.luck-jp-month:eq(' + i + ')').attr('jpCode'));
+										}
+									}
+									switch (itemMonth) {
+										case 0:
+											JinDouMall.rotateFnMonth(0, 330);
+											break;
+										case 1:
+											JinDouMall.rotateFnMonth(1, 270);
+											break;
+										case 2:
+											JinDouMall.rotateFnMonth(2, 210);
+											break;
+										case 3:
+											JinDouMall.rotateFnMonth(3, 150);
+											break;
+										case 4:
+											JinDouMall.rotateFnMonth(4, 90);
+											break;
+										case 5:
+											JinDouMall.rotateFnMonth(5, 30);
+											break;
+									}
+								} else if (data.biz.resultCode == '412') {//抽奖次数已达上限
+									$('.toast').show();
+									$('.toast').html('抽奖次数已达上限');
+									$('.luck-month').hide();//月度抽奖弹框隐藏
+									setTimeout(function () {
+										$('.toast').fadeOut();
+										JinDouMall.flag = true;
+										JinDouMall.bigTurnTable();//大转盘
+									}, 2000);
+								} else if (data.biz.resultCode == '413') {//奖品达到上线
+									/*$('.luck-jrcjjhyyw').show();
+												$('.luck-mallnone').html('抱歉，奖品已抢光');
+												$('.luck-sssq').hide();*/
+								} else if (data.biz.resultCode == '420') {//金豆不够
+									$('.luck-jdbz').show();
+									$('.luck-month').hide();//月度抽奖弹框隐藏
+									JinDouMall.flag = true;
+									//1本网		2异网
+									JinDouMall.bigTurnTable();//大转盘
+								} else {
+									JinDouMall.flag = true;
+									JinDouMall.bigTurnTable();//大转盘
+									JinDouMall.monthFail ++;
+									$('.luck-month').hide();//月度抽奖弹框隐藏
+									if(JinDouMall.monthFail === 1){
+										//第一次失败
+										$('.month-failOne').show();
+									}else if(JinDouMall.monthFail === 2){
+										//第二次失败
+										$('.month-failTwo').show();
+									}
+								}
+							} else {
+								JinDouMall.monthFail ++;
+								$('.luck-month').hide();//月度抽奖弹框隐藏
+								if(JinDouMall.monthFail === 1){
+									//第一次失败
+									$('.month-failOne').show();
+								}else if(JinDouMall.monthFail === 2){
+									//第二次失败
+									$('.month-failTwo').show();
+								}
+							}
+						}
+					}
+				});
+			},
+			//抽奖
+			mall: function () {
+				JinDouMall.flag = false;
+				var param = {
+					"activityId": JinDouMall.mallCode
+				}
+				$.ajax({
+					url: window.location.origin + "/gateway/golden/api/lottery",
+					type: "POST",
+					cache: false,
+					async: true,
+					contentType: "application/json;charset=utf-8",
+					dataType: "json",
+					data: JSON.stringify(param),
+					headers: {
+						"Authorization": "Bearer " + JinDouMall.loginData.token + "",
+						"dzqd-version": JinDouMall.sessData.version,
+						"fcode": 'p201041201',
+						"methodCode": 'I00012'
+					},
+					statusCode: {
+						401: function () {//token失效判断，跳转登录
+							// window.location = window.location.origin + '/Unifine/Unifine.html?platformCode=P201042201&ticket='+JinDouMall.data.ticket+'&backUrl='+JinDouMall.pageUrl+'&isClient='+JinDouMall.isClient;
+						}
+					},
+					success: function (data) {
+						if (data) {
+							if (data.code == '0') {
+								JinDouMall.mallInfo = data.biz;
+								if (JinDouMall.bRotate) return;
+								//resultCode=0中奖了
+								if (data.biz.resultCode == '0') {
+									JinDouMall.zjPrizeType = data.biz.resultInfo.type;//中奖类型
+									for (var i = 0; i < $('.luck-jp').size(); i++) {
+										if ($('.luck-jp:eq(' + i + ')').attr('id') == data.biz.resultInfo.id) {//一样 中奖
+											var item = parseInt($('.luck-jp:eq(' + i + ')').attr('jpCode'));
+										}
+									}
+									switch (item) {
+										case 0:
+											JinDouMall.rotateFn(0, 330);
+											break;
+										case 1:
+											JinDouMall.rotateFn(1, 270);
+											break;
+										case 2:
+											JinDouMall.rotateFn(2, 210);
+											break;
+										case 3:
+											JinDouMall.rotateFn(3, 150);
+											break;
+										case 4:
+											JinDouMall.rotateFn(4, 90);
+											break;
+										case 5:
+											JinDouMall.rotateFn(5, 30);
+											break;
+									}
+								} else if (data.biz.resultCode == '412') {//抽奖次数已达上限
+									$('.toast').show();
+									$('.toast').html('抽奖次数已达上限');
+									setTimeout(() => $('.toast').fadeOut(), 2000);
+								} else if (data.biz.resultCode == '413') {//奖品达到上线
+									/*$('.luck-jrcjjhyyw').show();
+												$('.luck-mallnone').html('抱歉，奖品已抢光');
+												$('.luck-sssq').hide();*/
+								} else if (data.biz.resultCode == '420') {//金豆不够
+									$('.luck-jdbz').show();
+									$('.luck-sssq').hide();//抽奖弹框隐藏
+									const endDom = $('#end_dom')
+									if(JinDouMall.monthChance >= 1){
+										// $('.i-cj').show();//大转盘tab隐藏
+										endDom.attr('src', endDom[0].dataset.commonSrc)
+										$('.zpOrqd').html('幸运大转盘');
+									}else{
+										// $('.i-cj').hide();//大转盘tab隐藏
+										endDom.attr('src', JinDouMall.dzpmycsUrl)
+										$('.zpOrqd').html('天天签到');
+									}
+								} else {
+									//500是服务器异常
+									//window.location.href = window.location.origin + '/JinDouMall/JinDouMall_error.html';
+								}
+							} else if (data.code == '111') {
+								$('.toast').show();
+								$('.toast').html('哎呦，操作太快，排队中~请稍后再试');
+								setTimeout(() => $('.toast').fadeOut(), 2000);
+							} else {
+								$('.toast').show();
+								$('.toast').html('哎呦，网络连接失败啦~请稍后再试');
+								setTimeout(() => $('.toast').fadeOut(), 2000);
+								//window.location.href = window.location.origin + '/JinDouMall/JinDouMall_error.html';
+							}
+						}
+					}
+				});
+			},
+			//设置时间
+			getTime: function () {
+				//获取服务器时间
+				tools.getServerDate(function (date, date_tiem) {
+					var hh = new Date(date_tiem).getHours();
+					var mm = new Date(date_tiem).getMinutes();
+					if (hh < 10) {
+						hh = '0' + hh
+					}
+					if (mm < 10) {
+						mm = '0' + mm
+					}
+					$('.loadbox .hh').html(hh);
+
+					$('.loadbox .mm').html(mm);
+
+				}, new Date().getTime(), function () {
+					location.replace();
+				});
+			},
+			goLinkEvent: function (e) {
+				const el = e.target.closest("[data-android-type]");
+				if (!el) return;
+				if (JinDouMall.clientType == '1') {//安卓
+					CtclientJS.goLink(el.dataset.androidType, el.dataset.androidUrl, '');
+				} else if (JinDouMall.clientType == '2') {//ios
+					goLink(el.dataset.iosType, el.dataset.iosUrl, '');
+				}else{
+					JinDouMall.wapTicketJump(el.dataset.androidUrl);
+				}
+				if (el.dataset.track) {
+					chinatelecom.track('hitEvent', JSON.parse(el.dataset.track));
+				}
+			},
+			addEvent: function () {
+				//一分钟调一次任务接口
+				let timer;
+				function loop(){
+					// 业务代码
+					JinDouMall.getTaskList();
+					// 1分钟后再调用自己
+					timer = setTimeout(loop,60000);
+				}
+				loop();
+				// 页面尺寸改变时实时触发
+				window.onresize = function () {
+					//重新定义瀑布流
+					JinDouMall.waterFall();
+				};
+				//初始化
+				window.onload = function () {
+					//实现瀑布流
+					JinDouMall.waterFall();
+				}
+				//吸顶
+				// var baseSize = 20 * document.documentElement.clientWidth / 375;
+				var navTop = 5 // $('.index-box .hd-box .hd-nav').offset().top - 4 * baseSize;
+				$(window).scroll(function () { //开始监听滚动条
+					JinDouMall.waterFall();
+					var topp = $(document).scrollTop();
+					//顶部样式
+					if (topp > 0) {
+						$('.index-box .fix-nav').addClass('fix');
+					} else {
+						$('.index-box .fix-nav').removeClass('fix');
+					}
+					//tab吸顶
+					if (topp >= navTop) {
+						$('.index-box .hd-box .hd-nav').addClass('sticky')
+					}
+					else {
+						$('.index-box .hd-box .hd-nav').removeClass('sticky')
+					}
+					//置顶按钮出现
+					if (topp >= 50) {
+						$('.go-top').show()
+					} else {
+						$('.go-top').hide()
+					}
+					//滑动到底部 加载数据
+					var windowHeight = $(window).height(); // 窗口高度
+					var documentHeight = $(document).height(); // 文档高度
+					var scrollTop = $(window).scrollTop(); // 滚动条距离顶部的距离
+					if (documentHeight - (scrollTop + windowHeight) < 10) {
+						// 触发事件的代码
+						//判断数据不为空并且等于20条
+						if (!$.isEmptyObject(JinDouMall.sessData.ExchangeGoodslist) && JinDouMall.sessData.ExchangeGoodslist.length >= 20) {
+							JinDouMall.clickCode = null
+							if (JinDouMall.pageFlag) {
+								JinDouMall.pageIndex++
+								JinDouMall.getGoods()//调取好物接口
+							}
+						}
+					}
+				})
+				//点击置顶按钮
+				$('.go-top').off("click").on("click", function () {
+					$('html , body').animate({ scrollTop: 0 }, 500);
+				})
+				//返回按钮
+				$(".i-back").off("click").on("click", function () {
+					chinatelecom.track('hitEvent', {
+						page_flag: JinDouMall.jdTotalNum,
+						bd_scence_id: "",
+						pit_location: "位置1",
+						pit_name: "返回",
+						pit_page_id: "jdsc_sy",
+						pit_page_name: "金豆商城首页",
+						track_id: "88424077"
+					});
+					if (JinDouMall.clientType == '1') {//安卓
+						CtclientJS.closeWebView();
+					} else if (JinDouMall.clientType == '2') {//ios
+						// closeWebView();
+						window.location.href = "objc://closeWebView";
+					}
+				});
+				//抽奖弹框
+				$(".to_cj").off("click").on("click", function () {
+					if(JinDouMall.cjNum >= 1 && parseInt(JinDouMall.jdTotalNum) >= parseInt(JinDouMall.consumeNum)){
+						//直接去日常的大转盘
+						JinDouMall.bigTurnTable();//大转盘
+					}else{
+						if (JinDouMall.clientType == '1') {//安卓
+							CtclientJS.goLink('33', 'https://wappark.189.cn/resources/dist/signNew.html?ticket=$ticket$', '');
+						} else if (JinDouMall.clientType == '2') {//ios
+							goLink('33', 'https://wappark.189.cn/resources/dist/signNew.html?ticket=$ticket$', '');
+						} else {
+							JinDouMall.wapTicketJump('https://wappark.189.cn/resources/dist/signNew.html?ticket=$ticket$');
+						}
+					}
+					// if (JinDouMall.cjNum < 1) return
+					// if (JinDouMall.jdTotalNum < 20) return
+
+					chinatelecom.track('hitEvent',{
+						bd_scence_id: "",
+						pit_location: "位置1_2",
+						pit_name: "幸运大转盘",
+						pit_page_id: "jdsc_sy",
+						pit_page_name: "金豆商城首页",
+						track_id: "88424077"
+					});
+				});
+				//活动规则
+				$('.hdgz-link').off('click').on('click', function () {
+					JinDouMall.getRule();//规则
+					$('.dialog-hdgz').show();
+					chinatelecom.track('hitEvent', {
+						page_flag: JinDouMall.jdTotalNum,
+						bd_scence_id: "",
+						pit_location: "位置2_2",
+						pit_name: "规则",
+						pit_page_id: "jdsc_sy",
+						pit_page_name: "金豆商城首页",
+						track_id: "48711452"
+					});
+				});
+				//分享按钮
+				$('.i-share').off('click').on('click', function () {
+					if (JinDouMall.clientType == '1') {//安卓
+						onShare();
+					} else if (JinDouMall.clientType == '2') {//ios
+						iOnShare();
+					}
+					chinatelecom.track('hitEvent', {
+						page_flag: JinDouMall.jdTotalNum,
+						bd_scence_id: "",
+						pit_location: "位置2_3",
+						pit_name: "分享",
+						pit_page_id: "jdsc_sy",
+						pit_page_name: "金豆商城首页",
+						track_id: "48711452"
+					});
+				});
+				//过期金豆
+				$('.jd_deadline').off('click').on('click', function () {
+					$('.dialog_jd_deadline').show();
+					chinatelecom.track('hitEvent',{
+						bd_scence_id: "",
+						pit_location: "位置1_1",
+						pit_name: '即将过期 ' + JinDouMall.jdTotalNum,
+						pit_page_id: "jdsc_sy",
+						pit_page_name: "金豆商城首页",
+						track_id: "88424077"
+					});
+				});
+				//关闭弹框
+				$('.dialog-box .close, .dialog-box .btn').off('click').on('click', function () {
+					$('.dialog-box').hide();
+				});
+				//关闭中奖弹框
+				$('.dialog-box .close_zjtk').off('click').on('click', function () {
+					$('.luck-zjtk').hide();
+					if (JinDouMall.cjNum == 0) {//没有机会了
+						$('.luck-sssq').hide();//此时不需要特效
+					}
+				});
+				//关闭活动规则
+				$('.gz-close').off('click').on('click', function () {
+					$('.dialog-hdgz').hide();
+				});
+				//金豆收支明细
+				$('.luck-jdszmx').off('click').on('click', function () {
+					//(1:金豆收支 2:权益兑换 3：商城兑换 4：抽奖奖品）
+					if (window.location.origin == 'http://wapact.zsc.189.cn' || window.location.origin == 'https://wapact.zsc.189.cn') {//测试
+						if (JinDouMall.clientType == '1') {//安卓
+							CtclientJS.goLink('5', 'http://wapsidedevsz.zsc.189.cn/resources/dist/recordsNew.html?ticket=$ticket$&type=1', '');
+						} else if (JinDouMall.clientType == '2') {//ios
+							goLink('5', 'http://wapsidedevsz.zsc.189.cn/resources/dist/recordsNew.html?ticket=$ticket$&type=1', '');
+						} else {
+							JinDouMall.wapTicketJump('http://wapsidedevsz.zsc.189.cn/resources/dist/recordsNew.html?ticket=$ticket$&type=1');
+						}
+					} else {
+						if (!tools.isNull(JinDouMall.sessData.version)) {//gray不为空，是灰度
+							if (JinDouMall.clientType == '1') {//安卓
+								CtclientJS.goLink('5', 'https://wappark.189.cn/resources/dist/recordsNew.html?ticket=$ticket$&type=1', '');
+							} else if (JinDouMall.clientType == '2') {//ios
+								goLink('5', 'https://wappark.189.cn/resources/dist/recordsNew.html?ticket=$ticket$&type=1', '');
+							} else {
+								JinDouMall.wapTicketJump('https://wappark.189.cn/resources/dist/recordsNew.html?ticket=$ticket$&type=1');
+							}
+						} else {//生产
+							if (JinDouMall.clientType == '1') {//安卓
+								CtclientJS.goLink('5', 'https://wappark.189.cn/resources/dist/recordsNew.html?ticket=$ticket$&type=1', '');
+							} else if (JinDouMall.clientType == '2') {//ios
+								goLink('5', 'https://wappark.189.cn/resources/dist/recordsNew.html?ticket=$ticket$&type=1', '');
+							} else {
+								JinDouMall.wapTicketJump('https://wappark.189.cn/resources/dist/recordsNew.html?ticket=$ticket$&type=1');
+							}
+						}
+					}
+					chinatelecom.track('hitEvent',{
+						bd_scence_id: "",
+						pit_location: "位置1_1",
+						pit_name: '我的金豆 ' + JinDouMall.jdTotalNum,
+						pit_page_id: "jdsc_sy",
+						pit_page_name: "金豆商城首页",
+						track_id: "88424077"
+					});
+				});
+				//金豆中奖兑换记录
+				$('.luck-jdszmx2').off('click').on('click', function () {
+					//(1:金豆收支 2:权益兑换 3：商城兑换 4：抽奖奖品）
+					if (window.location.origin == 'http://wapact.zsc.189.cn' || window.location.origin == 'https://wapact.zsc.189.cn') {//测试
+						if (JinDouMall.clientType == '1') {//安卓
+							CtclientJS.goLink('5', 'http://wapsidedevsz.zsc.189.cn/resources/dist/recordsNew.html?ticket=$ticket$&type=4', '');
+						} else if (JinDouMall.clientType == '2') {//ios
+							goLink('5', 'http://wapsidedevsz.zsc.189.cn/resources/dist/recordsNew.html?ticket=$ticket$&type=4', '');
+						} else {
+							JinDouMall.wapTicketJump('http://wapsidedevsz.zsc.189.cn/resources/dist/recordsNew.html?ticket=$ticket$&type=4');
+						}
+					} else {
+						if (!tools.isNull(JinDouMall.sessData.version)) {//gray不为空，是灰度
+							if (JinDouMall.clientType == '1') {//安卓
+								CtclientJS.goLink('5', 'https://wappark.189.cn/resources/dist/recordsNew.html?ticket=$ticket$&type=4', '');
+							} else if (JinDouMall.clientType == '2') {//ios
+								goLink('5', 'https://wappark.189.cn/resources/dist/recordsNew.html?ticket=$ticket$&type=4', '');
+							} else {
+								JinDouMall.wapTicketJump('https://wappark.189.cn/resources/dist/recordsNew.html?ticket=$ticket$&type=4');
+							}
+						} else {
+							if (JinDouMall.clientType == '1') {//安卓
+								CtclientJS.goLink('5', 'https://wappark.189.cn/resources/dist/recordsNew.html?ticket=$ticket$&type=4', '');
+							} else if (JinDouMall.clientType == '2') {//ios
+								goLink('5', 'https://wappark.189.cn/resources/dist/recordsNew.html?ticket=$ticket$&type=4', '');
+							} else {
+								JinDouMall.wapTicketJump('https://wappark.189.cn/resources/dist/recordsNew.html?ticket=$ticket$&type=4');
+							}
+						}
+					}
+					chinatelecom.track('hitEvent',{
+						bd_scence_id: "",
+						pit_location: "位置1_3",
+						pit_name: "中奖/兑换记录",
+						pit_page_id: "jdsc_sy",
+						pit_page_name: "金豆商城首页",
+						track_id: "88424077"
+					});
+				});
+				//去签到
+				$('.goSignIn').off('click').on('click', function () {
+					//测试
+					if (window.location.origin == 'http://wapact.zsc.189.cn/') {
+						if (JinDouMall.clientType == '1') {//安卓
+							CtclientJS.goLink('33', 'http://wapsidedevsz.zsc.189.cn/resources/dist/signNew.html?ticket=$ticket$', '');
+						} else if (JinDouMall.clientType == '2') {//ios
+							//生产
+							goLink('33', 'http://wapsidedevsz.zsc.189.cn/resources/dist/signNew.html?ticket=$ticket$', '');
+						} else {
+							JinDouMall.wapTicketJump('http://wapsidedevsz.zsc.189.cn/resources/dist/signNew.html?ticket=$ticket$');
+						}
+					} else {//生产
+						if (JinDouMall.clientType == '1') {//安卓
+							CtclientJS.goLink('33', 'https://wappark.189.cn/resources/dist/signNew.html?ticket=$ticket$', '');
+						} else if (JinDouMall.clientType == '2') {//ios
+							//生产
+							goLink('33', 'https://wappark.189.cn/resources/dist/signNew.html?ticket=$ticket$', '');
+						} else {
+							JinDouMall.wapTicketJump('https://wappark.189.cn/resources/dist/signNew.html?ticket=$ticket$');
+						}
+					}
+					chinatelecom.track('hitEvent', {
+						page_flag: JinDouMall.jdTotalNum,
+						bd_scence_id: "",
+						pit_location: "位置3_3",
+						pit_name: "去赚金豆",
+						pit_page_id: "jdsc_sy",
+						pit_page_name: "金豆商城首页",
+						track_id: "87653667"
+					});
+				});
+				//点击转盘触发阻止冒泡
+				$(".zp_box").off('click').on('click', function (event) {
+					event.stopPropagation();    //  阻止事件冒泡
+				});
+				//月度大转盘抽奖规则
+				$('.zp-more_month').off('click').on('click', function (event) {
+					chinatelecom.track('hitEvent',{
+						pit_location:"位置3",
+						pit_name:"【抽奖规则/奖品明细】",
+						pit_page_id:"yychlfldbt",
+						pit_page_name:"月月抽好礼，福利兑不停",
+						track_id:"74327815"
+					});
+					//测试地址：
+					// window.location.href = 'http://172.16.50.39:31680/mas-pub-ui/spm/newActivity/ACTCODE20250414LXFG3SGI?activityCode=ACTCODE20250414LXFG3SGI&yxai=ACTCODE20250414LXFG3SGI';
+					//生产地址：
+					if (JinDouMall.clientType == '1') {//安卓
+						CtclientJS.goLink('5', 'https://wapact.189.cn:9001/mas-pub-ui/spm/newActivity/ACTCODE20250512EL1TB2TY?activityCode=ACTCODE20250512EL1TB2TY&yxai=ACTCODE20250512EL1TB2TY', '');
+					} else if (JinDouMall.clientType == '2') {//ios
+						goLink('5', 'https://wapact.189.cn:9001/mas-pub-ui/spm/newActivity/ACTCODE20250512EL1TB2TY?activityCode=ACTCODE20250512EL1TB2TY&yxai=ACTCODE20250512EL1TB2TY', '');
+					} else {
+						window.location.href = 'https://wapact.189.cn:9001/mas-pub-ui/spm/newActivity/ACTCODE20250512EL1TB2TY?activityCode=ACTCODE20250512EL1TB2TY&yxai=ACTCODE20250512EL1TB2TY';
+					}
+				});
+				//抽奖规则
+				$('.zp-more').off('click').on('click', function (event) {
+					chinatelecom.track('hitEvent', {
+						original_price: JinDouMall.cjNum,
+						page_flag: JinDouMall.jdTotalNum,
+						bd_scence_id: "",
+						pit_location: "位置4",
+						pit_name: '抽奖规则\\奖品明细',
+						pit_page_id: "jdsc_xydzp",
+						pit_page_name: "幸运大转盘",
+						track_id: "80885414"
+					});
+					if (JinDouMall.clientType == '1') {//安卓
+						CtclientJS.goLink('5', 'https://wapact.189.cn:9001/mas-pub-ui/spm/newActivity/ACTCODE20240814YRBTRHAY?activityCode=ACTCODE20240814YRBTRHAY&yxai=ACTCODE20240814YRBTRHAY', '');
+					} else if (JinDouMall.clientType == '2') {//ios
+						goLink('5', 'https://wapact.189.cn:9001/mas-pub-ui/spm/newActivity/ACTCODE20240814YRBTRHAY?activityCode=ACTCODE20240814YRBTRHAY&yxai=ACTCODE20240814YRBTRHAY', '');
+					} else {
+						window.location.href = 'https://wapact.189.cn:9001/mas-pub-ui/spm/newActivity/ACTCODE20240814YRBTRHAY?activityCode=ACTCODE20240814YRBTRHAY&yxai=ACTCODE20240814YRBTRHAY';
+					}
+				});
+				//月度抽奖
+				$('.pointer_month').off('click').on('click', function (event) {
+					event.stopPropagation();    //  阻止事件冒泡
+					//金豆数量够不够
+					if (JinDouMall.flag) {
+						if (parseInt(JinDouMall.jdTotalNum) >= 100) {//够
+							JinDouMall.mallMonth();
+						} else {//金豆不足
+							$('.luck-month').hide();
+							$('.luck-jdbz').show();
+						}
+					}
+					if($(this).hasClass('up')){
+						chinatelecom.track('hitEvent',{
+							pit_location:"位置1",
+							pit_name:"【抽奖】",
+							pit_page_id:"yychlfldbt",
+							pit_page_name:"月月抽好礼，福利兑不停",
+							track_id:"69425852"
+						});
+					}else if($(this).hasClass('down')){
+						chinatelecom.track('hitEvent',{
+							pit_location:"位置2",
+							pit_name:"【立即抽奖】",
+							pit_page_id:"yychlfldbt",
+							pit_page_name:"月月抽好礼，福利兑不停",
+							track_id:"60829951"
+						});
+					}
+				});
+				//抽奖
+				$('.pointer').off('click').on('click', function (event) {
+					event.stopPropagation();    //  阻止事件冒泡
+					//金豆数量够不够
+					if (JinDouMall.flag) {
+						if (JinDouMall.cjNum === 0) {
+							$('.luck-sssq').hide();
+							if (JinDouMall.userMaxType == 0) {//0：无上限；1：总上限；2：日上限；3：月上线
+
+							} else if (JinDouMall.userMaxType == 1) {
+
+							} else if (JinDouMall.userMaxType == 2) {
+								$('.luck-jrcjjhyyw').show();
+							} else if (JinDouMall.userMaxType == 3) {
+								$('.luck-bycjjhyyw').show();
+							}
+						} else {
+							if (parseInt(JinDouMall.jdTotalNum) >= parseInt(JinDouMall.consumeNum)) {//够
+								JinDouMall.mall();
+							} else if (parseInt(JinDouMall.jdTotalNum) < parseInt(JinDouMall.consumeNum)) {//金豆不足
+								$('.luck-sssq').hide();
+								$('.luck-jdbz').show();
+								const endDom = $('#end_dom')
+								if(JinDouMall.monthChance >= 1){
+									// $('.i-cj').show();//大转盘tab隐藏
+									endDom.attr('src', endDom[0].dataset.commonSrc)
+									$('.zpOrqd').html('幸运大转盘');
+								}else{
+									// $('.i-cj').hide();//大转盘tab隐藏
+									endDom.attr('src', JinDouMall.dzpmycsUrl)
+									$('.zpOrqd').html('天天签到');
+								}
+							}
+						}
+					}
+					if ($(this).is('.zp_go')) {//是中间的抽奖按钮
+						chinatelecom.track('hitEvent', {
+							original_price: JinDouMall.cjNum,
+							page_flag: JinDouMall.jdTotalNum,
+							bd_scence_id: "",
+							pit_location: "位置3",
+							pit_name: "抽奖",
+							pit_page_id: "jdsc_xydzp",
+							pit_page_name: "幸运大转盘",
+							track_id: "90531050"
+						});
+					} else if ($(this).is('.zp-btn')) {//是下面的抽奖按钮 左边
+						chinatelecom.track('hitEvent', {
+							original_price: JinDouMall.cjNum,
+							page_flag: JinDouMall.jdTotalNum,
+							bd_scence_id: "",
+							pit_location: "位置3",
+							pit_name: $(this).find('p1').html(),
+							pit_page_id: "jdsc_xydzp",
+							pit_page_name: "幸运大转盘",
+							track_id: "28928989"
+						});
+					} else if ($(this).is('.btn2')) {//是下面的抽奖按钮  右边
+						chinatelecom.track('hitEvent', {
+							original_price: JinDouMall.cjNum,
+							page_flag: JinDouMall.jdTotalNum,
+							bd_scence_id: "",
+							pit_location: "位置3",
+							pit_name: $(this).find('p1').html(),
+							pit_page_id: "jdsc_xydzp",
+							pit_page_name: "幸运大转盘",
+							track_id: "28928989"
+						});
+					}
+				});
+				//关闭金豆不足弹框
+				$('.luck-gbjdbz').off('click').on('click', function () {
+					$('.luck-jdbz').hide();
+				});
+				//关闭谢谢参与弹框
+				$('.luck-gbxxcy').off('click').on('click', function () {
+					$('.luck-wzjtk').hide();
+				});
+				//再抽一次
+				$('.luck-oneMoreTime').off('click').on('click', function () {
+					if (JinDouMall.oneMoreTime == 'yes') {
+						$('.luck-wzjtk').hide();
+						JinDouMall.checkMall('2');
+					} else {//去摸金
+						//生产
+						// if (JinDouMall.clientType == '1') {//安卓
+						//   CtclientJS.goLink('5', 'https://wapside.189.cn:9001/resources/dxzt/space.html?ticket=$ticket$', '');
+						// } else if (JinDouMall.clientType == '2') {//ios
+						//   goLink('5', 'https://wapside.189.cn:9001/resources/dxzt/space.html?ticket=$ticket$', '');
+						// }
+					}
+				});
+				//抽奖大转盘的立即使用
+				$('.zp-btn-box .btn1').off('click').on('click', function () {
+					if (JinDouMall.zjPrizeType == '3') {//是金豆
+						$('.luck-sssq').hide();//转盘隐藏，展示首页
+					} else {//不是金豆
+						if (JinDouMall.clientType == '1') {//安卓
+							if (!tools.isNull(JinDouMall.mallInfo.resultInfo.anJumpLink)) {
+								CtclientJS.goLink(JinDouMall.mallInfo.resultInfo.anJumpType, JinDouMall.mallInfo.resultInfo.anJumpLink, '');
+							} else if (!tools.isNull(JinDouMall.mallInfo.resultInfo.anJumpLink1)) {
+								CtclientJS.goLink(JinDouMall.mallInfo.resultInfo.anJumpType1, JinDouMall.mallInfo.resultInfo.anJumpLink1, '');
+							} else {
+								CtclientJS.goLink(JinDouMall.mallInfo.resultInfo.anJumpType2, JinDouMall.mallInfo.resultInfo.anJumpLink2, '');
+							}
+						} else if (JinDouMall.clientType == '2') {//ios
+							if (!tools.isNull(JinDouMall.mallInfo.resultInfo.anJumpLink)) {
+								goLink(JinDouMall.mallInfo.resultInfo.iosJumpType, JinDouMall.mallInfo.resultInfo.iosJumpLink, '');
+							} else if (!tools.isNull(JinDouMall.mallInfo.resultInfo.anJumpLink1)) {
+								goLink(JinDouMall.mallInfo.resultInfo.iosJumpType1, JinDouMall.mallInfo.resultInfo.iosJumpLink1, '');
+							} else {
+								goLink(JinDouMall.mallInfo.resultInfo.iosJumpType2, JinDouMall.mallInfo.resultInfo.iosJumpLink2, '');
+							}
+						} else {
+							if (!tools.isNull(JinDouMall.mallInfo.resultInfo.wapJumpLink)) {
+								JinDouMall.wapTicketJump(JinDouMall.mallInfo.resultInfo.wapJumpLink);
+							} else if (!tools.isNull(JinDouMall.mallInfo.resultInfo.wapJumpLink1)) {
+								JinDouMall.wapTicketJump(JinDouMall.mallInfo.resultInfo.wapJumpLink1);
+							} else if (!tools.isNull(JinDouMall.mallInfo.resultInfo.wapJumpLink2)) {
+								JinDouMall.wapTicketJump(JinDouMall.mallInfo.resultInfo.wapJumpLink2);
+							}
+						}
+					}
+					chinatelecom.track('hitEvent', {
+						original_price: JinDouMall.cjNum,
+						page_flag: JinDouMall.jdTotalNum,
+						bd_scence_id: "",
+						pit_location: "位置3",
+						pit_name: '立即使用',
+						pit_page_id: "jdsc_xydzp",
+						pit_page_name: "幸运大转盘",
+						track_id: "28928989"
+					});
+				});
+				//查看奖品
+				$('.luck-ckjp').off('click').on('click', function () {
+					if (JinDouMall.zjPrizeType == '3') {//是金豆
+						$('.luck-sssq').hide();//转盘隐藏，展示首页
+						$('.luck-zjtk').hide();
+					} else {//不是金豆
+						if (JinDouMall.clientType == '1') {//安卓
+							if (!tools.isNull(JinDouMall.mallInfo.resultInfo.anJumpLink)) {
+								CtclientJS.goLink(JinDouMall.mallInfo.resultInfo.anJumpType, JinDouMall.mallInfo.resultInfo.anJumpLink, '');
+							} else if (!tools.isNull(JinDouMall.mallInfo.resultInfo.anJumpLink1)) {
+								CtclientJS.goLink(JinDouMall.mallInfo.resultInfo.anJumpType1, JinDouMall.mallInfo.resultInfo.anJumpLink1, '');
+							} else {
+								CtclientJS.goLink(JinDouMall.mallInfo.resultInfo.anJumpType2, JinDouMall.mallInfo.resultInfo.anJumpLink2, '');
+							}
+						} else if (JinDouMall.clientType == '2') {//ios
+							if (!tools.isNull(JinDouMall.mallInfo.resultInfo.anJumpLink)) {
+								goLink(JinDouMall.mallInfo.resultInfo.iosJumpType, JinDouMall.mallInfo.resultInfo.iosJumpLink, '');
+							} else if (!tools.isNull(JinDouMall.mallInfo.resultInfo.anJumpLink1)) {
+								goLink(JinDouMall.mallInfo.resultInfo.iosJumpType1, JinDouMall.mallInfo.resultInfo.iosJumpLink1, '');
+							} else {
+								goLink(JinDouMall.mallInfo.resultInfo.iosJumpType2, JinDouMall.mallInfo.resultInfo.iosJumpLink2, '');
+							}
+						} else {
+							if (!tools.isNull(JinDouMall.mallInfo.resultInfo.wapJumpLink)) {
+								JinDouMall.wapTicketJump(JinDouMall.mallInfo.resultInfo.wapJumpLink);
+							} else if (!tools.isNull(JinDouMall.mallInfo.resultInfo.wapJumpLink1)) {
+								JinDouMall.wapTicketJump(JinDouMall.mallInfo.resultInfo.wapJumpLink1);
+							} else if (!tools.isNull(JinDouMall.mallInfo.resultInfo.wapJumpLink2)) {
+								JinDouMall.wapTicketJump(JinDouMall.mallInfo.resultInfo.wapJumpLink2);
+							}
+						}
+					}
+				});
+				//继续抽奖
+				$('.luck-jxcj').off('click').on('click', function () {
+					$('.luck-zjtk').hide();
+					if (JinDouMall.cjNum >= 1) {//若抽奖次数>=1
+						//继续抽奖
+						JinDouMall.checkMall('2');
+					} else {//若抽奖次数 == 0
+						$('.luck-sssq').hide();
+					}
+				});
+				//金豆不足，去做任务
+				$('.zjd-control').off('click').on('click', function () {
+					JinDouMall.wapTicketJump('https://wappark.189.cn/resources/dist/signNew.html?ticket=$ticket$&type=task', '33');
+
+					chinatelecom.track('hitEvent',{
+						bd_scence_id:"",
+						pit_location:"位置3",
+						pit_name:"赚金豆",
+						pit_page_id:"jdsc_sy",
+						pit_page_name:"金豆商城首页",
+						track_id:"87653667"
+					});
+				});
+				//今日抽奖机会已用完
+				$('.luck-gbjrcjjhyyw').off('click').on('click', function () {
+					$('.luck-jrcjjhyyw').hide();
+				});
+				//本月抽奖机会已用完
+				$('.luck-gbbycjjhyyw').off('click').on('click', function () {
+					$('.luck-bycjjhyyw').hide();
+				});
+				//点击toast消失
+				$('.toast').off('click').on('click', function () {
+					$('.toast').fadeOut();
+				});
+				//点击蒙层
+				$('.more-nav .mask').off('click').on('click', function () {
+					//$('.more-nav').removeClass('fix').removeClass('on');
+					$('.more-nav-middle').show();
+					$('.more-nav-top').hide();
+				});
+				//点击抽奖关闭按钮，关闭弹框
+				$('.tr-close').off('click').on('click', function () {
+					var endElement = $('#end_dom');
+					var startElement = $('#start_dom');
+					var startX = startElement.offset().left + startElement.width() / 2;
+					var startY = startElement.offset().top + startElement.height() / 2;
+					var endX = endElement.offset().left + endElement.width() / 2;
+					var endY = endElement.offset().top + endElement.width() / 2;
+					var bool = new Parabola({
+						//偏移位置
+						el: $('#start_dom'),
+						offset: [Number(endX - startX), Number((endY - startY))],
+						//抛物线曲率，就是弯曲的程度，越接近于0越像直线，默认0.001
+						curvature: 0.115,
+						//运动的时间，默认500毫秒
+						duration: 500,
+						//运动后执行的回调函数
+						callback: function () {
+							console.log("完成后回调");
+							endElement.addClass('hideAnimate');
+							$('.luck-sssq').hide();
+						},
+					});
+					startElement.addClass('moveAnimate');
+					startElement.parents('.dialog-box').addClass('opc')
+					startElement.parent().siblings().hide()
+					bool.start();
+					chinatelecom.track('hitEvent', {
+						original_price: JinDouMall.cjNum,
+						page_flag: JinDouMall.jdTotalNum,
+						bd_scence_id: "",
+						pit_location: "位置1",
+						pit_name: "关闭",
+						pit_page_id: "jdsc_xydzp",
+						pit_page_name: "幸运大转盘",
+						track_id: "77885337"
+					});
+				});
+				//点击抽奖关闭按钮，关闭弹框
+				// $('.tr-close-month').off('click').on('click', function () {
+				// 	$('.luck-month').hide();
+				//
+				// });
+				//点击月度抽奖失败弹框关闭按钮，关闭弹框
+				$('.close-month').off('click').on('click', function () {
+					$('.month-failOne,.month-failTwo,.luck-zjtk-month,.luck-month').hide();//隐藏弹框
+					if($(this).hasClass('over')){
+						JinDouMall.monthChance = 0
+					}
+					//1本网		2异网
+					// if(JinDouMall.userType == '1'){ //本网  异网不展示大转盘
+					// 	JinDouMall.bigTurnTable();//大转盘
+					// }else{
+					// 	$('.luck-sssq').hide();//抽奖弹框隐藏
+					// 	$('.i-cj').hide();//大转盘tab隐藏
+					// }
+				});
+				// 通知轮播
+				// $('.marquee-content').liMarquee();
+			}
+		}
+	</script>
+</head>
+
+<body class="bg-img">
+<div class="index-box">
+	<div class="hdgz-link">活动规则</div>
+	<div class="jd-box">
+			<div class="top">
+					<div class="jd-num">
+							<div class="luck-jdszmx">
+									<div>
+											<p class="num luck-cfs" id="myJdNum">0</p>
+											<div>
+													<p>我的金豆</p>
+													<img src="https://www.189.cn/wapactivity/JinDouMall/260713/img/i-arrow.png" alt="">
+											</div>
+									</div>
+							</div>
+							<div class="jd_deadline" style="display:none">
+									<div>
+											<p class="num" id="myJdNum2"></p>
+											<div>
+													<p>即将过期</p>
+													<img src="https://www.189.cn/wapactivity/JinDouMall/260713/img/i-arrow.png" alt="">
+											</div>
+									</div>
+							</div>
+					</div>
+					<div class="jd-control to_cj">
+							<img id="end_dom"
+								src="https://www.189.cn/wapactivity/JinDouMall/260713/img/i-dzp.png"
+								data-common-src="https://www.189.cn/wapactivity/JinDouMall/260713/img/i-dzp.png"
+								alt="">
+							<div>
+									<p class="zpOrqd">幸运大转盘</p>
+									<img src="https://www.189.cn/wapactivity/JinDouMall/260713/img/i-arrow.png" alt="" id="xydzp">
+							</div>
+					</div>
+					<div class="jd-control luck-jdszmx2">
+							<img src="https://www.189.cn/wapactivity/JinDouMall/260713/img/i-dhjl.png" alt="">
+							<div>
+									<p>中奖/兑换记录</p>
+									<img src="https://www.189.cn/wapactivity/JinDouMall/260713/img/i-arrow.png" alt="">
+							</div>
+					</div>
+			</div>
+			<div class="bot-tips">
+					<img src="https://www.189.cn/wapactivity/JinDouMall/260713/img/i-tips.png" alt="">
+					<div class="marquee-content">
+							<p id="tips"></p>
+					</div>
+			</div>
+	</div>
+	<div class="jd-list">
+<div class="jd-list-scroll">
+	<ul id="tasklist">
+		
+		<li class="empty_gray" style="height: 2.8rem"></li>
+		<li class="empty_gray" style="height: 2.8rem"></li>
+		<li class="empty_gray" style="height: 2.8rem"></li>
+
+	</ul>
+</div>
+			<div class="zjd-control">
+				<img src="https://www.189.cn/wapactivity/JinDouMall/260713/img/jd-img.png" alt="">
+				<div>赚金豆</div>
+			</div>
+	</div>
+	<div class="zq-box">
+			<div class="zq-list1">
+					<p class="title" id="hwsbTitle">&nbsp;</p>
+					<div class="swiper zq-swiper">
+							<div class="swiper-wrapper" id="hwsbBox">
+
+								<div class="swiper-slide empty_gray" style="height: 3.5rem">
+								</div>
+								<div class="swiper-slide empty_gray" style="height: 3.5rem">
+								</div>
+	
+							</div>
+					</div>
+			</div>
+			<div class="zq-list1">
+					<p class="title" id="esyxTitle">&nbsp;</p>
+					<ul id="esyxBox">
+							<li class="empty_gray" style="height: 3.5rem"></li>
+							<li class="empty_gray" style="height: 3.5rem"></li>
+					</ul>
+			</div>
+	</div>
+	<div class="zq-box">
+			<div class="zq-list1">
+					<p class="title" id="spclTitle">&nbsp;</p>
+					<ul id="spclBox">
+							<li class="empty_gray" style="height: 3.5rem"></li>
+							<li class="empty_gray" style="height: 3.5rem"></li>
+					</ul>
+			</div>
+				<div class="zq-list2">
+					<ul id="qtspBox">
+							<li class="empty_gray"></li>
+							<li class="empty_gray"></li>
+					</ul>
+			</div>
+	</div>
+	<!-- 好物列表 10rem 为解决没加载数据前空白不够问题-->
+	<div class="hd-box" style="height: 15rem;">
+		<div class="hd-nav">
+			<!-- 一级标题-->
+			<div class="top-nav swiper-container" id="nav">
+				<div class="swiper-wrapper nav_wrapper">
+				</div>
+			</div>
+			<!-- 二级标题-->
+			<div class="bot-nav">
+				<div>
+					<ul class="bot_wrapper">
+						<!--            <li class="on" data-index="1">上新好物</li>-->
+						<!--            <li data-index="2">热门推荐</li>-->
+						<!--            <li data-index="3">综合排序</li>-->
+					</ul>
+				</div>
+			</div>
+		</div>
+		<!-- 好物列表-->
+		<div class="hd-content">
+			<ul class="hd-list">
+			</ul>
+			<p class="more-desc" id="mordDesc"></p>
+		</div>
+	</div>
+	<div class="go-top"><img src="https://www.189.cn/wapactivity/JinDouMall/theNewVersion/img/go-top.png" alt=""></div>
+</div>
+<!-- 月度抽奖大转盘-->
+<div class="dialog-box luck-month" style="display: none;">
+	<div class="dialog-content">
+		<div class="tr-close-month close-month"></div>
+		<img src="https://www.189.cn/wapactivity/JinDouMall/month/img/jd-title.png" class="title-img_month" alt="">
+		<div class="zp-desc">
+			<div>
+				<img src="https://www.189.cn/wapactivity/JinDouMall/theNewVersion/img/jd-img2.png" alt="">
+				<p>我的金豆<span class="luck-cfs"></span></p>
+			</div>
+		</div>
+		<div class="zp_box_container month">
+			<div class="zp_box_month" id="start_dom_month">
+				<div class="zp_bor">
+					<i class="light1"></i>
+					<i class="light2"></i>
+					<i class="light3"></i>
+					<i class="light4"></i>
+					<i class="light5"></i>
+					<i class="light6"></i>
+					<i class="light7"></i>
+					<i class="light8"></i>
+					<i class="light9"></i>
+					<i class="light10"></i>
+					<i class="light11"></i>
+					<i class="light12"></i>
+					<div class="zp_pb_month pan_month" id="rotate_month">
+					</div>
+					<a class="zp_go_month pointer_month up"></a>
+				</div>
+			</div>
+		</div>
+		<p class="mid-tips">单个用户每月最多可参与1次哦~</p>
+		<div class="zp-btn_month pointer_month down">
+			<p class="p1">立即抽奖</p>
+		</div>
+		<!--<p class="zp-more_month">
+			抽奖规则\奖品明细
+			<img src="https://www.189.cn/wapactivity/JinDouMall/img/jd-more.png" alt="">
+		</p>-->
+	</div>
+</div>
+<!--试手气 大转盘-->
+<div class="dialog-box luck-sssq" style="display: none;">
+	<div class="dialog-content" style="">
+		<div class="tr-close dialog-close"></div>
+		<img src="https://www.189.cn/wapactivity/JinDouMall/theNewVersion/img/jd-title.png" class="title-img" alt="">
+		<div class="zp-desc">
+			<div>
+				<img src="https://www.189.cn/wapactivity/JinDouMall/theNewVersion/img/jd-img2.png" alt="">
+				<p>我的金豆<span class="luck-cfs"></span></p>
+			</div>
+		</div>
+		<div class="zp_box_container">
+			<div class="zp_box" id="start_dom">
+				<div class="zp_bor">
+					<i class="light1"></i>
+					<i class="light2"></i>
+					<i class="light3"></i>
+					<i class="light4"></i>
+					<i class="light5"></i>
+					<i class="light6"></i>
+					<i class="light7"></i>
+					<i class="light8"></i>
+					<i class="light9"></i>
+					<i class="light10"></i>
+					<i class="light11"></i>
+					<i class="light12"></i>
+					<div class="zp_pb pan" id="rotate">
+					</div>
+					<a class="zp_go pointer"></a>
+				</div>
+			</div>
+		</div>
+		<div class="zp-btn pointer">
+			<p class="p1">立即抽奖</p>
+			<p class="p2">今日可抽剩余<span class="luck-jrkcj"></span>次</p>
+		</div>
+		<div class="zp-btn-box" style="display: none">
+			<div class="btn1">立即使用</div>
+			<div class="btn2 pointer">
+				<p class="p1">继续抽奖</p>
+				<p class="p2">今日可抽剩余<span class="luck-jrkcj"></span>次</p>
+			</div>
+		</div>
+		<!--<p class="zp-more">抽奖规则\奖品明细 <img src="https://www.189.cn/wapactivity/JinDouMall/img/jd-more.png" alt=""></p>-->
+	</div>
+</div>
+<!--金豆过期-->
+<div class="dialog-box dialog_jd_deadline" style="display: none;">
+	<div class="dialog-content">
+		<div class="dialog-confirm">
+			<div class="close"></div>
+			<div class="remark">
+				<p><span>金豆有效期为3个月</span>，即：每个自然月最后一天的24点，已超过3个月的金豆将自动过期；当用户使用金豆兑换奖品时，系统会优先为您使用更早获得的金豆，避免过期未使用而失效。</p>
+			</div>
+			<div class="btn">我知道了</div>
+		</div>
+	</div>
+</div>
+<!--活动规则-->
+<div class="dialog-box dialog-hdgz" style="display: none;">
+	<div class="dialog-content">
+		<div class="dialog-text-box">
+			<p class="title">金豆商城说明</p>
+			<a class="gz-close"><img alt="" src="https://www.189.cn/wapactivity/JinDouMall/img/gz-close.png"></a>
+			<div class="luck-rule">
+				<img src="https://www.189.cn/wapactivity/common/images/load.gif" style="position:relative;top:5rem;left: 6rem;">
+				<p style="text-align: center;margin-top: 5rem;">加载中请稍后</p>
+			</div>
+		</div>
+	</div>
+</div>
+<!--金豆不足弹框-->
+<div class="dialog-box luck-jdbz" style="display: none;">
+	<div class="dialog-content">
+		<div class="dialog-confirm">
+			<div class="close zj-close luck-gbjdbz"></div>
+			<p class="title">金豆不够了</p>
+			<p class="text">去做任务赚金豆吧</p>
+			<div class="btn luck-qzrw">去做任务</div>
+		</div>
+	</div>
+</div>
+<!--未中奖弹框-->
+<div class="dialog-box luck-wzjtk" style="display: none;">
+	<div class="dialog-content">
+		<div class="dialog-confirm">
+			<div class="close zj-close luck-gbxxcy"></div>
+			<p class="zj-title"><span><span class="luck-luckTitle"></span></span></p>
+			<p class="zj-desc luck-txt"></p>
+			<div class="btn luck-oneMoreTime"></div>
+		</div>
+	</div>
+</div>
+<!--月度中奖弹框-->
+<div class="dialog-box luck-zjtk-month" style="display: none;">
+	<div class="dialog-content">
+		<div class="dialog-confirm p-t-1">
+			<div class="close close-month over"></div>
+			<p class="title-p">期待你的每一次参与！</p>
+			<img src="" alt="" class="mid-img zj-img-month">
+			<p class="text luck-malltit-month"></p>
+			<div class="btn-box">
+				<div class="left luck-jdszmx2">立即使用</div>
+				<div class="right close-month over">兑换更多</div>
+			</div>
+		</div>
+	</div>
+</div>
+<!--中奖弹框-->
+<div class="dialog-box luck-zjtk" style="display: none;">
+	<div class="dialog-content">
+		<div class="dialog-confirm p-t-05">
+			<div class="close  close_zjtk"></div>
+			<p class="title1">恭喜您，中奖啦!</p>
+			<img src="" class="mid-img zj-img" alt="">
+			<p class="num luck-malltit"></p>
+			<div class="btn-box">
+				<div aria-label="立即使用" class="left luck-ckjp btn-login"
+					 onkeydown="if (event.keyCode == 13 || event.keyCode == 32) { this.click(); }" role="button" tabindex="0">
+					立即使用</div>
+				<div aria-label="继续抽奖" class="right luck-jxcj btn-login"
+					 onkeydown="if (event.keyCode == 13 || event.keyCode == 32) { this.click(); }" role="button" tabindex="0">
+					继续抽奖</div>
+			</div>
+		</div>
+	</div>
+</div>
+<!--今日抽奖机会已用完-->
+<div class="dialog-box luck-jrcjjhyyw" style="display: none;">
+	<div class="dialog-content">
+		<div class="dialog-confirm">
+			<div class="close zj-close luck-gbjrcjjhyyw"></div>
+			<p class="title">今日抽奖机会已用完</p>
+			<p class="text">明天再来吧</p>
+			<div class="btn luck-gbjrcjjhyyw">我知道了</div>
+		</div>
+	</div>
+</div>
+<!--本月抽奖机会已用完-->
+<div class="dialog-box luck-bycjjhyyw" style="display: none;">
+	<div class="dialog-content">
+		<div class="dialog-confirm">
+			<div class="close zj-close luck-gbbycjjhyyw"></div>
+			<p class="title">今日抽奖机会已用完</p>
+			<p class="text">明天再来吧</p>
+			<div class="btn luck-gbbycjjhyyw">我知道了</div>
+		</div>
+	</div>
+</div>
+<!-- 去详情页前协议弹框-->
+<div class="dialog-box luck-xytk" style="display: none;">
+	<div class="dialog-confirm">
+		<p class="title"></p>
+		<p class="desc"></p>
+		<div class="btn-box xytk">
+			<div class="cancel"></div>
+			<div class="sure"></div>
+		</div>
+	</div>
+</div>
+<!--月度抽奖第一次失败-->
+<div class="dialog-box month-failOne" style="display: none;">
+	<div class="dialog-content">
+		<div class="dialog-confirm p-t-1">
+			<div class="close close-month"></div>
+			<img src="https://www.189.cn/wapactivity/JinDouMall/month/img/null-img.png" alt="" class="null-img">
+			<p class="p1">抱歉， 网络出问题啦~ <br>
+				抽兑失败~</p>
+			<div class="btn-box">
+				<div class="left close-month">立即关闭</div>
+				<div class="right pointer_month">点击重试</div>
+			</div>
+		</div>
+	</div>
+</div>
+<!--月度抽奖第二次失败-->
+<div class="dialog-box month-failTwo" style="display: none;">
+	<div class="dialog-content">
+		<div class="dialog-confirm p-t-1">
+			<div class="close close-month"></div>
+			<img src="https://www.189.cn/wapactivity/JinDouMall/month/img/null-img.png" alt="" class="null-img">
+			<p class="p1">抱歉小主~参与人数过多，抽兑失败，<br>
+				请稍后再试~</p>
+			<div class="btn close-month">我已知悉</div>
+		</div>
+	</div>
+</div>
+<!--toast-->
+<div class="toast" style="display: none;"></div>
+<script type="text/javascript">
+	$(function () {
+		JinDouMall.init();
+	});
+</script>
+<script charset='UTF-8' src="https://res-behaviordata.189.cn/behavior/chinatelecom.min.js"></script>
+<script charset='UTF-8' src="https://res-behaviordata.189.cn/behavior/autotrack.js"></script>
+</body>
+
+</html>
